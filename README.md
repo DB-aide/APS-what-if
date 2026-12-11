@@ -27,6 +27,15 @@ A special output is the flowchart which helps to understand the logic flow throu
 track which statements in "determineSMB-basal" were executed and which not together with the reasoning 
 of those decisions taken from the original code.
 
+## Desktop Python dependency
+
+The desktop emulator uses Matplotlib for its plots and PDF output. Install the dependencies
+with the same Python environment used to launch the emulator:
+
+```bash
+python3 -m pip install -r requirements.txt
+```
+
 # Latest major change
 There is a new release called QPythonPlus required for Android14 and above which allows running the emulator on phones. 
 With older Android versions the previous qpython 3L / 3S still work, even with these updated scripts.

@@ -1,0 +1,2 @@
+AAPS scan from Demo_Sports_Adaptations for SMB comparison created on Fri, 11 Dec 2026 14:54:38 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.7.zip

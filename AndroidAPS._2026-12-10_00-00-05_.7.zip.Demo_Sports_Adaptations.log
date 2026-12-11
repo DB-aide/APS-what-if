@@ -1,0 +1,133 @@
+==================================================================
+Echo of software versions used
+------------------------------------------------------------------
+ emulator home directory       /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/
+ dated: 2026-01-04 12:00       module name: emulator_GUI.py
+ dated: 2026-03-10 22:20       module name: emulator_core.py
+ dated: 2026-01-05 10:50       module name: determine_basal.py
+------------------------------------------------------------------
+Echo of execution parameters used
+------------------------------------------------------------------
+Logfile(s) to scan    /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/*.zip
+Output options        All/-pred/-flowchart/LIST
+Decimal symbol        ,
+Start of time window  2000-01-01T00:00:00Z
+End of time window    2099-12-31T23:59:59Z
+==================================================================
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:54:38 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.7.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:54:39 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:54:41 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.9.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:54:43 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.0.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:54:44 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.1.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:54:46 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.2.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:54:48 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.3.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:54:49 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.4.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:54:51 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.5.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:54:53 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.6.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:54:55 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.7.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:54:56 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.8.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:54:58 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.9.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:55:00 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.10.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:55:02 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.11.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:55:03 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.12.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:55:05 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.13.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:55:07 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.14.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:55:08 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.15.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:55:10 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.16.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:55:12 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.17.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:55:13 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.18.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:55:15 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.19.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:55:17 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.20.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:55:18 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.21.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:55:20 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.22.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:55:21 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.23.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:55:23 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.24.zip
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:55:24 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.25.zip
+END

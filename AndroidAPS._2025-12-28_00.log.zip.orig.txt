@@ -1,0 +1,2490 @@
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:32:27 +0100
+FILE=/home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+
+========== loop in row 297 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:00:30.772Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.29
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.07
+dura_ISF by-passed; bg is only 0.0 m at level 186.0
+final ISF factor is 1.29 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 23.7, CSF: 11.85
+Carb Impact: 13.6 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 13.6 mg/dL per 5m; UAM Duration: 3.0 hours
+EventualBG is 277.0 ;
+minPredBG: 151.0 minIOBPredBG: 113.0 minZTGuardBG: 60.0
+ minUAMPredBG: 241.0
+ avgPredBG: 195.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 240 minutes
+naive_eventualBG: 42.0 bgUndershoot: 18.5 zeroTempDuration 240 zeroTempEffect: 85 carbsReq: -6
+IOB 6.092 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 42.0,30m 0.0U/h temp needed; last bolus 2.9m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 4,5, BGI: -0,3, ISF: 1,3, CR: 2, Target: 5,0, minPredBG 8,4, minGuardBG 10,8, IOBpredBG 6,3, UAMpredBG 15,4; Eventual BG 15,4 >= 5,5,  insulinReq 2.57; maxBolus 0.7; setting 30m low temp of 0.0U/h. Waiting 0m 8s to microbolus again.
+
+========== loop in row 481 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:01:36.714Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.21
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.07
+dura_ISF by-passed; bg is only 0.0 m at level 188.0
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 14.1 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 14.1 mg/dL per 5m; UAM Duration: 3.0 hours
+EventualBG is 279.0 ;
+minPredBG: 149.0 minIOBPredBG: 110.0 minZTGuardBG: 55.0
+ minUAMPredBG: 243.0
+ avgPredBG: 194.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 240 minutes
+naive_eventualBG: 36.0 bgUndershoot: 24.5 zeroTempDuration 240 zeroTempEffect: 91 carbsReq: -5
+IOB 6.026 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 36.0,60m 0.0U/h temp needed; last bolus 4.0m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 4,7, BGI: -0,3, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 8,3, minGuardBG 10,9, IOBpredBG 6,1, UAMpredBG 15,5; Eventual BG 15,5 >= 5,5,  insulinReq 2.33; maxBolus 0.7; setting 60m low temp of 0.0U/h. Microbolusing 0.7U. 
+
+========== loop in row 1489 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:02:33.354Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.15
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.07
+dura_ISF by-passed; bg is only 0.0 m at level 191.0
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 15.3 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 15.3 mg/dL per 5m; UAM Duration: 3.0 hours
+EventualBG is 287.0 ;
+minPredBG: 148.0 minIOBPredBG: 103.0 minZTGuardBG: 44.0
+ minUAMPredBG: 252.0
+ avgPredBG: 195.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 240 minutes
+naive_eventualBG: 22.0 bgUndershoot: 38.5 zeroTempDuration 240 zeroTempEffect: 91 carbsReq: -4
+IOB 6.665 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 22.0,60m 0.0U/h temp needed; last bolus 0.8m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 5,1, BGI: -0,3, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 8,2, minGuardBG 11,1, IOBpredBG 5,7, UAMpredBG 15,9; Eventual BG 15,9 >= 5,5,  insulinReq 2.29; maxBolus 0.7; setting 60m low temp of 0.0U/h. Waiting 2m 11s to microbolus again.
+
+========== loop in row 1952 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:03:31.564Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.1
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.06
+dura_ISF by-passed; bg is only 0.0 m at level 192.0
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 15.3 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 15.3 mg/dL per 5m; UAM Duration: 3.0 hours
+EventualBG is 289.0 ;
+minPredBG: 150.0 minIOBPredBG: 106.0 minZTGuardBG: 46.0
+ minUAMPredBG: 253.0
+ avgPredBG: 198.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 240 minutes
+naive_eventualBG: 25.0 bgUndershoot: 35.5 zeroTempDuration 240 zeroTempEffect: 91 carbsReq: -4
+IOB 6.603 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 25.0,60m 0.0U/h temp needed; last bolus 1.8m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 5,1, BGI: -0,3, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 8,3, minGuardBG 11,2, IOBpredBG 5,9, UAMpredBG 16,1; Eventual BG 16,1 >= 5,5,  insulinReq 2.37; maxBolus 0.7; setting 60m low temp of 0.0U/h. Waiting 1m 12s to microbolus again.
+
+========== loop in row 2275 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:04:32.180Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.04
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.05
+dura_ISF by-passed; bg is only 5.0 m at level 187.5
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 14.3 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 14.3 mg/dL per 5m; UAM Duration: 3.0 hours
+EventualBG is 273.0 ;
+minPredBG: 145.0 minIOBPredBG: 102.0 minZTGuardBG: 47.0
+ minUAMPredBG: 243.0
+ avgPredBG: 188.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 240 minutes
+naive_eventualBG: 27.0 bgUndershoot: 33.5 zeroTempDuration 240 zeroTempEffect: 91 carbsReq: -5
+IOB 6.538 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 27.0,60m 0.0U/h temp needed; last bolus 2.8m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 4,8, BGI: -0,4, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 8,1, minGuardBG 11,1, IOBpredBG 5,7, UAMpredBG 15,2; Eventual BG 15,2 >= 5,5,  insulinReq 2.17; maxBolus 0.7; setting 60m low temp of 0.0U/h. Waiting 0m 12s to microbolus again.
+
+========== loop in row 2618 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:05:33.116Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+Parabolic fit extrapolates a maximum of 11,0 in about 25.2 minutes
+acce_ISF adaptation is 0.99
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.01
+dura_ISF by-passed; bg is only 5.0 m at level 187.5
+strongest autoISF factor 1.21 weakened to 1.19 as bg decelerates already
+final ISF factor is 1.19 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.7, CSF: 12.85
+Carb Impact: 9.5 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 9.5 mg/dL per 5m; UAM Duration: 2.2 hours
+EventualBG is 133.0 ;
+minPredBG: 88.0 minIOBPredBG: 71.0 minZTGuardBG: 43.0
+ minUAMPredBG: 133.0
+ avgPredBG: 102.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 125 minutes
+naive_eventualBG: 23.0 bgUndershoot: 37.5 zeroTempDuration 240 zeroTempEffect: 93 carbsReq: -4
+IOB 6.471 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 23.0,60m 0.0U/h temp needed; last bolus 3.8m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 3,2, BGI: -0,4, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 4,9, minGuardBG 7,4, IOBpredBG 3,9, UAMpredBG 7,4; Eventual BG 7,4 >= 5,5,  insulinReq -0.08; setting 60m low temp of 0.0U/h. 
+
+========== loop in row 2825 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:06:30.938Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+Parabolic fit extrapolates a maximum of 10,8 in about 17.0 minutes
+acce_ISF adaptation is 0.98
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.0
+dura_ISF by-passed; bg is only 5.0 m at level 188.0
+strongest autoISF factor 1.21 weakened to 1.19 as bg decelerates already
+final ISF factor is 1.19 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.7, CSF: 12.85
+Carb Impact: 6.6 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 6.6 mg/dL per 5m; UAM Duration: 1.5 hours
+EventualBG is 76.0 ;
+minPredBG: 60.0 minIOBPredBG: 56.0 minZTGuardBG: 43.0
+ minUAMPredBG: 76.0
+ avgPredBG: 66.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 105 minutes
+BG projected to remain above 3,4 for 140 minutes
+naive_eventualBG: 23.0 bgUndershoot: 37.5 zeroTempDuration 140 zeroTempEffect: 54 carbsReq: -1
+---------- Reason --------------------------
+COB: 0, Dev: 2,2, BGI: -0,4, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 3,3, minGuardBG 4,2, IOBpredBG 3,1, UAMpredBG 4,2; Eventual BG 4,2 < 4,5, 4793m@0,00 is a lot less than needed. 
+
+========== loop in row 3020 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:07:32.229Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 0.81
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.0
+dura_ISF by-passed; bg is only 5.0 m at level 190.0
+strongest autoISF factor 1.21 weakened to 0.98 as bg decelerates already
+final ISF factor is 0.98 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 31.2, CSF: 15.6
+Carb Impact: 6.1 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 6.1 mg/dL per 5m; UAM Duration: 1.4 hours
+EventualBG is 39.0 ;
+minPredBG: 28.0 minIOBPredBG: 39.0 minZTGuardBG: 15.0
+ minUAMPredBG: 39.0
+ avgPredBG: 28.0 COB: 0.0 / 0.0
+minGuardBG 1,9 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 80 minutes
+BG projected to remain above 3,4 for 95 minutes
+naive_eventualBG: -9.0 bgUndershoot: 69.5 zeroTempDuration 95 zeroTempEffect: 44 carbsReq: 2
+---------- Reason --------------------------
+COB: 0, Dev: 2,1, BGI: -0,5, ISF: 1,7, CR: 2, Target: 5,0, minPredBG 1,6, minGuardBG 1,9, IOBpredBG 2,2, UAMpredBG 2,2; minGuardBG 1,9 < 3,4
+
+========== loop in row 3207 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:08:32.277Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+Parabolic fit extrapolates a maximum of 10,8 in about 14.8 minutes
+acce_ISF adaptation is 0.98
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.0
+dura_ISF by-passed; bg is only 5.0 m at level 191.0
+strongest autoISF factor 1.21 weakened to 1.19 as bg decelerates already
+final ISF factor is 1.19 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.7, CSF: 12.85
+Carb Impact: 4.8 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 4.8 mg/dL per 5m; UAM Duration: 1.2 hours
+EventualBG is 58.0 ;
+minPredBG: 52.0 minIOBPredBG: 52.0 minZTGuardBG: 48.0
+ minUAMPredBG: 56.0
+ avgPredBG: 54.0 COB: 0.0 / 0.0
+minGuardBG 3,1 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 100 minutes
+BG projected to remain above 3,4 for 125 minutes
+naive_eventualBG: 29.0 bgUndershoot: 31.5 zeroTempDuration 125 zeroTempEffect: 48 carbsReq: -1
+---------- Reason --------------------------
+COB: 0, Dev: 1,6, BGI: -0,4, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 2,9, minGuardBG 3,1, IOBpredBG 2,9, UAMpredBG 3,1; minGuardBG 3,1 < 3,4
+
+========== loop in row 3392 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:09:33.042Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+Parabolic fit extrapolates a maximum of 11,6 in about 43.6 minutes
+acce_ISF adaptation is 0.99
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.0
+dura_ISF adaptation is 1.06 because ISF 30.6 did not do it for 10.0m
+strongest autoISF factor 1.21 weakened to 1.2 as bg decelerates already
+final ISF factor is 1.2 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.5, CSF: 12.75
+Carb Impact: 6.8 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 6.8 mg/dL per 5m; UAM Duration: 1.8 hours
+EventualBG is 95.0 ;
+minPredBG: 74.0 minIOBPredBG: 67.0 minZTGuardBG: 52.0
+ minUAMPredBG: 95.0
+ avgPredBG: 81.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 115 minutes
+naive_eventualBG: 34.0 bgUndershoot: 26.5 zeroTempDuration 240 zeroTempEffect: 92 carbsReq: -5
+IOB 6.204 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 34.0,60m 0.0U/h temp needed; last bolus 7.8m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 2,3, BGI: -0,4, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 4,1, minGuardBG 5,3, IOBpredBG 3,7, UAMpredBG 5,3;  insulinReq -0.63; setting 60m low temp of 0.0U/h. 
+
+========== loop in row 3592 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:10:32.764Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+Parabolic fit extrapolates a maximum of 11,6 in about 43.0 minutes
+acce_ISF adaptation is 0.99
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.02
+dura_ISF adaptation is 1.06 because ISF 30.6 did not do it for 10.0m
+strongest autoISF factor 1.21 weakened to 1.2 as bg decelerates already
+final ISF factor is 1.2 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.5, CSF: 12.75
+Carb Impact: 10.9 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 10.9 mg/dL per 5m; UAM Duration: 3.0 hours
+EventualBG is 219.0 ;
+minPredBG: 132.0 minIOBPredBG: 93.0 minZTGuardBG: 55.0
+ minUAMPredBG: 208.0
+ avgPredBG: 156.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 240 minutes
+naive_eventualBG: 37.0 bgUndershoot: 23.5 zeroTempDuration 240 zeroTempEffect: 92 carbsReq: -5
+IOB 6.135 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 37.0,60m 0.0U/h temp needed; last bolus 8.8m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 3,6, BGI: -0,4, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 7,3, minGuardBG 10,9, IOBpredBG 5,2, UAMpredBG 12,2; Eventual BG 12,2 >= 5,5,  insulinReq 1.65; maxBolus 0.7; setting 60m low temp of 0.0U/h. Microbolusing 0.7U. 
+
+========== loop in row 4224 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:11:32.800Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+Parabolic fit extrapolates a maximum of 12,9 in about 89.6 minutes
+acce_ISF adaptation is 1.0
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.03
+dura_ISF adaptation is 1.06 because ISF 30.6 did not do it for 10.0m
+strongest autoISF factor 1.21 weakened to 1.2 as bg decelerates already
+final ISF factor is 1.2 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.4, CSF: 12.7
+Carb Impact: 12.1 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 12.1 mg/dL per 5m; UAM Duration: 3.0 hours
+EventualBG is 230.0 ;
+minPredBG: 130.0 minIOBPredBG: 85.0 minZTGuardBG: 42.0
+ minUAMPredBG: 217.0
+ avgPredBG: 157.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 240 minutes
+naive_eventualBG: 22.0 bgUndershoot: 38.5 zeroTempDuration 240 zeroTempEffect: 91 carbsReq: -4
+IOB 6.766 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 22.0,60m 0.0U/h temp needed; last bolus 0.9m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 4,0, BGI: -0,4, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 7,2, minGuardBG 11,1, IOBpredBG 4,7, UAMpredBG 12,8; Eventual BG 12,8 >= 5,5,  insulinReq 1.57; maxBolus 0.7; setting 60m low temp of 0.0U/h. Waiting 2m 7s to microbolus again.
+
+========== loop in row 4413 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:12:32.956Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+Parabolic fit extrapolates a maximum of 10,9 in about 15.3 minutes
+acce_ISF adaptation is 0.98
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.02
+dura_ISF adaptation is 1.06 because ISF 30.6 did not do it for 10.0m
+strongest autoISF factor 1.21 weakened to 1.19 as bg decelerates already
+final ISF factor is 1.19 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.7, CSF: 12.85
+Carb Impact: 10.5 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 10.5 mg/dL per 5m; UAM Duration: 2.8 hours
+EventualBG is 182.0 ;
+minPredBG: 112.0 minIOBPredBG: 75.0 minZTGuardBG: 41.0
+ minUAMPredBG: 182.0
+ avgPredBG: 129.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 135 minutes
+naive_eventualBG: 21.0 bgUndershoot: 39.5 zeroTempDuration 240 zeroTempEffect: 93 carbsReq: -4
+IOB 6.695 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 21.0,60m 0.0U/h temp needed; last bolus 1.9m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 3,5, BGI: -0,4, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 6,2, minGuardBG 10,1, IOBpredBG 4,2, UAMpredBG 10,1; Eventual BG 10,1 >= 5,5,  insulinReq 0.86; setting 60m low temp of 0.0U/h. Waiting 1m 7s to microbolus again.
+
+========== loop in row 4608 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:13:36.265Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+Parabolic fit extrapolates a maximum of 11,0 in about 16.1 minutes
+acce_ISF adaptation is 0.99
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.0
+dura_ISF adaptation is 1.06 because ISF 30.6 did not do it for 10.0m
+strongest autoISF factor 1.21 weakened to 1.19 as bg decelerates already
+final ISF factor is 1.19 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.6, CSF: 12.8
+Carb Impact: 7.2 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 7.2 mg/dL per 5m; UAM Duration: 1.8 hours
+EventualBG is 86.0 ;
+minPredBG: 63.0 minIOBPredBG: 56.0 minZTGuardBG: 40.0
+ minUAMPredBG: 86.0
+ avgPredBG: 71.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 105 minutes
+BG projected to remain above 3,4 for 140 minutes
+naive_eventualBG: 20.0 bgUndershoot: 40.5 zeroTempDuration 140 zeroTempEffect: 54 carbsReq: -1
+IOB 6.622 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 20.0,60m 0.0U/h temp needed; last bolus 2.9m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 2,4, BGI: -0,4, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 3,5, minGuardBG 4,8, IOBpredBG 3,1, UAMpredBG 4,8;  insulinReq -1.05; setting 60m low temp of 0.0U/h. 
+
+========== loop in row 4792 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:14:34.780Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+Parabolic fit extrapolates a maximum of 10,8 in about 8.7 minutes
+acce_ISF adaptation is 0.99
+bg_ISF adaptation is 1.21
+pp_ISF adaptation by-passed as no rise or too short lived
+dura_ISF adaptation is 1.08 because ISF 30.6 did not do it for 15.0m
+strongest autoISF factor 1.21 weakened to 1.19 as bg decelerates already
+final ISF factor is 1.19 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.7, CSF: 12.85
+Carb Impact: 2.3 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 2.3 mg/dL per 5m; UAM Duration: 0.6 hours
+EventualBG is 39.0 ;
+minPredBG: 38.0 minIOBPredBG: 39.0 minZTGuardBG: 38.0
+ minUAMPredBG: 39.0
+ avgPredBG: 38.0 COB: 0.0 / 0.0
+minGuardBG 1,2 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 80 minutes
+BG projected to remain above 3,4 for 95 minutes
+naive_eventualBG: 19.0 bgUndershoot: 41.5 zeroTempDuration 95 zeroTempEffect: 37 carbsReq: 0
+---------- Reason --------------------------
+COB: 0, Dev: 0,8, BGI: -0,4, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 2,1, minGuardBG 1,2, IOBpredBG 2,2, UAMpredBG 2,2; minGuardBG 1,2 < 3,4
+
+========== loop in row 5014 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:15:35.944Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 0.77
+bg_ISF adaptation is 1.21
+pp_ISF adaptation by-passed as no rise or too short lived
+dura_ISF adaptation is 1.08 because ISF 30.6 did not do it for 15.0m
+strongest autoISF factor 1.21 weakened to 0.94 as bg decelerates already
+final ISF factor is 0.94 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 32.7, CSF: 16.35
+Carb Impact: 1.4 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 1.4 mg/dL per 5m; UAM Duration: 0.3 hours
+EventualBG is 39.0 ;
+minPredBG: -3.0 minIOBPredBG: 39.0 minZTGuardBG: -3.0
+ minUAMPredBG: 39.0
+ avgPredBG: -3.0 COB: 0.0 / 0.0
+minGuardBG -1,7 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 55 minutes
+BG projected to remain above 3,4 for 65 minutes
+naive_eventualBG: -27.0 bgUndershoot: 90.5 zeroTempDuration 65 zeroTempEffect: 32 carbsReq: 4
+---------- Reason --------------------------
+COB: 0, Dev: 0,5, BGI: -0,5, ISF: 1,8, CR: 2, Target: 5,0, minPredBG -0,2, minGuardBG -1,7, IOBpredBG 2,2, UAMpredBG 2,2; minGuardBG -1,7 < 3,4
+
+========== loop in row 5199 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:16:35.364Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 0.89
+bg_ISF adaptation is 1.21
+pp_ISF adaptation by-passed as no rise or too short lived
+dura_ISF adaptation is 1.08 because ISF 30.6 did not do it for 15.0m
+strongest autoISF factor 1.21 weakened to 1.08 as bg decelerates already
+final ISF factor is 1.08 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 28.3, CSF: 14.15
+Carb Impact: -0.8 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: -0.8 mg/dL per 5m; UAM Duration: 0.0 hours
+EventualBG is 30.0 ;
+minPredBG: 24.0 minIOBPredBG: 39.0 minZTGuardBG: 24.0
+ minUAMPredBG: 39.0
+ avgPredBG: 24.0 COB: 0.0 / 0.0
+minGuardBG -0,3 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 60 minutes
+BG projected to remain above 3,4 for 70 minutes
+naive_eventualBG: 4.0 bgUndershoot: 65.5 zeroTempDuration 70 zeroTempEffect: 30 carbsReq: 3
+---------- Reason --------------------------
+COB: 0, Dev: 1,4, BGI: -0,5, ISF: 1,6, CR: 2, Target: 5,0, minPredBG 1,3, minGuardBG -0,3, IOBpredBG 2,2; minGuardBG -0,3 < 3,4
+
+========== loop in row 5386 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:17:35.039Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 0.91
+bg_ISF adaptation is 1.21
+pp_ISF adaptation by-passed as no rise or too short lived
+dura_ISF adaptation is 1.08 because ISF 30.6 did not do it for 15.0m
+strongest autoISF factor 1.21 weakened to 1.1 as bg decelerates already
+final ISF factor is 1.1 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 27.7, CSF: 13.85
+Carb Impact: -0.9 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: -0.9 mg/dL per 5m; UAM Duration: 0.0 hours
+EventualBG is 30.0 ;
+minPredBG: 28.0 minIOBPredBG: 39.0 minZTGuardBG: 28.0
+ minUAMPredBG: 39.0
+ avgPredBG: 28.0 COB: 0.0 / 0.0
+minGuardBG -0,1 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 60 minutes
+BG projected to remain above 3,4 for 70 minutes
+naive_eventualBG: 9.0 bgUndershoot: 61.5 zeroTempDuration 70 zeroTempEffect: 29 carbsReq: 2
+---------- Reason --------------------------
+COB: 0, Dev: 1,2, BGI: -0,5, ISF: 1,5, CR: 2, Target: 5,0, minPredBG 1,6, minGuardBG -0,1, IOBpredBG 2,2; minGuardBG -0,1 < 3,4
+
+========== loop in row 5573 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:18:36.379Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 0.91
+bg_ISF adaptation is 1.21
+pp_ISF adaptation by-passed as no rise or too short lived
+dura_ISF adaptation is 1.11 because ISF 30.6 did not do it for 20.0m
+strongest autoISF factor 1.21 weakened to 1.1 as bg decelerates already
+final ISF factor is 1.1 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 27.9, CSF: 13.95
+Carb Impact: 0.3 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 0.3 mg/dL per 5m; UAM Duration: 0.2 hours
+EventualBG is 39.0 ;
+minPredBG: 26.0 minIOBPredBG: 39.0 minZTGuardBG: 26.0
+ minUAMPredBG: 39.0
+ avgPredBG: 26.0 COB: 0.0 / 0.0
+minGuardBG 0,2 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 60 minutes
+BG projected to remain above 3,4 for 75 minutes
+naive_eventualBG: 7.0 bgUndershoot: 57.5 zeroTempDuration 75 zeroTempEffect: 31 carbsReq: 2
+---------- Reason --------------------------
+COB: 0, Dev: 0,1, BGI: -0,5, ISF: 1,5, CR: 2, Target: 5,0, minPredBG 1,4, minGuardBG 0,2, IOBpredBG 2,2, UAMpredBG 2,2; minGuardBG 0,2 < 3,4
+
+========== loop in row 5760 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:19:35.943Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 0.84
+bg_ISF adaptation is 1.21
+pp_ISF adaptation by-passed as no rise or too short lived
+dura_ISF by-passed; bg is only 0.0 m at level 178.0
+strongest autoISF factor 1.21 weakened to 1.02 as bg decelerates already
+final ISF factor is 1.02 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 30.1, CSF: 15.05
+Carb Impact: 0.0 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 0.0 mg/dL per 5m; UAM Duration: 0.0 hours
+EventualBG is -8.0 ;
+minPredBG: 12.0 minIOBPredBG: 39.0 minZTGuardBG: 12.0
+ minUAMPredBG: 39.0
+ avgPredBG: 12.0 COB: 0.0 / 0.0
+minGuardBG -0,7 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 55 minutes
+BG projected to remain above 3,4 for 65 minutes
+naive_eventualBG: -8.0 bgUndershoot: 73.5 zeroTempDuration 65 zeroTempEffect: 29 carbsReq: 3
+---------- Reason --------------------------
+COB: 0, Dev: 0,0, BGI: -0,5, ISF: 1,7, CR: 2, Target: 5,0, minPredBG 0,7, minGuardBG -0,7, IOBpredBG 2,2; minGuardBG -0,7 < 3,4
+
+========== loop in row 5956 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:20:35.393Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 0.81
+bg_ISF adaptation is 1.2
+pp_ISF adaptation by-passed as no rise or too short lived
+dura_ISF by-passed; bg is only 0.0 m at level 174.0
+strongest autoISF factor 1.2 weakened to 0.97 as bg decelerates already
+final ISF factor is 0.97 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 31.4, CSF: 15.7
+Carb Impact: -1.6 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: -1.6 mg/dL per 5m; UAM Duration: 0.0 hours
+EventualBG is -12.0 ;
+minPredBG: 2.0 minIOBPredBG: 39.0 minZTGuardBG: 2.0
+ minUAMPredBG: 39.0
+ avgPredBG: 2.0 COB: 0.0 / 0.0
+minGuardBG -1,8 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 45 minutes
+BG projected to remain above 3,4 for 55 minutes
+naive_eventualBG: -18.0 bgUndershoot: 92.5 zeroTempDuration 55 zeroTempEffect: 26 carbsReq: 4
+---------- Reason --------------------------
+COB: 0, Dev: 0,3, BGI: -0,5, ISF: 1,7, CR: 2, Target: 5,0, minPredBG 0,1, minGuardBG -1,8, IOBpredBG 2,2; minGuardBG -1,8 < 3,4
+
+========== loop in row 6140 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:21:38.175Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 0.89
+bg_ISF adaptation is 1.2
+pp_ISF adaptation by-passed as no rise or too short lived
+dura_ISF by-passed; bg is only 0.0 m at level 173.0
+strongest autoISF factor 1.2 weakened to 1.07 as bg decelerates already
+final ISF factor is 1.07 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 28.7, CSF: 14.35
+Carb Impact: -3.3 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: -3.3 mg/dL per 5m; UAM Duration: 0.0 hours
+EventualBG is 48.0 ;
+minPredBG: 18.0 minIOBPredBG: 39.0 minZTGuardBG: 18.0
+ minUAMPredBG: 39.0
+ avgPredBG: 18.0 COB: 0.0 / 0.0
+minGuardBG -1,3 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 45 minutes
+BG projected to remain above 3,4 for 55 minutes
+naive_eventualBG: 0.0 bgUndershoot: 83.5 zeroTempDuration 55 zeroTempEffect: 24 carbsReq: 4
+---------- Reason --------------------------
+COB: 0, Dev: 2,7, BGI: -0,5, ISF: 1,6, CR: 2, Target: 5,0, minPredBG 1,0, minGuardBG -1,3, IOBpredBG 2,2; minGuardBG -1,3 < 3,4
+
+========== loop in row 6328 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:22:39.064Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 0.93
+bg_ISF adaptation is 1.2
+pp_ISF adaptation by-passed as no rise or too short lived
+dura_ISF by-passed; bg is only 0.0 m at level 175.0
+strongest autoISF factor 1.2 weakened to 1.12 as bg decelerates already
+final ISF factor is 1.12 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 27.3, CSF: 13.65
+Carb Impact: -0.7 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: -0.7 mg/dL per 5m; UAM Duration: 0.0 hours
+EventualBG is 17.0 ;
+minPredBG: 29.0 minIOBPredBG: 39.0 minZTGuardBG: 29.0
+ minUAMPredBG: 39.0
+ avgPredBG: 29.0 COB: 0.0 / 0.0
+minGuardBG 0,2 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 55 minutes
+BG projected to remain above 3,4 for 70 minutes
+naive_eventualBG: 12.0 bgUndershoot: 56.5 zeroTempDuration 70 zeroTempEffect: 29 carbsReq: 2
+---------- Reason --------------------------
+COB: 0, Dev: 0,3, BGI: -0,5, ISF: 1,5, CR: 2, Target: 5,0, minPredBG 1,6, minGuardBG 0,2, IOBpredBG 2,2; minGuardBG 0,2 < 3,4
+
+========== loop in row 6516 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:23:42.666Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 0.97
+bg_ISF adaptation is 1.21
+pp_ISF adaptation by-passed as no rise or too short lived
+dura_ISF by-passed; bg is only 5.0 m at level 180.0
+strongest autoISF factor 1.21 weakened to 1.16 as bg decelerates already
+final ISF factor is 1.16 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 26.3, CSF: 13.15
+Carb Impact: 3.4 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 3.4 mg/dL per 5m; UAM Duration: 0.3 hours
+EventualBG is 44.0 ;
+minPredBG: 39.0 minIOBPredBG: 39.0 minZTGuardBG: 39.0
+ minUAMPredBG: 39.0
+ avgPredBG: 39.0 COB: 0.0 / 0.0
+minGuardBG 1,3 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 75 minutes
+BG projected to remain above 3,4 for 95 minutes
+naive_eventualBG: 23.0 bgUndershoot: 37.5 zeroTempDuration 95 zeroTempEffect: 37 carbsReq: 0
+---------- Reason --------------------------
+COB: 0, Dev: 1,2, BGI: -0,4, ISF: 1,5, CR: 2, Target: 5,0, minPredBG 2,2, minGuardBG 1,3, IOBpredBG 2,2, UAMpredBG 2,2; minGuardBG 1,3 < 3,4
+
+========== loop in row 6712 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:24:37.519Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation by-passed as correlation 0.834 is too low
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.03
+dura_ISF adaptation is 1.13 because ISF 30.6 did not do it for 25.0m
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 8.5 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 8.5 mg/dL per 5m; UAM Duration: 0.7 hours
+EventualBG is 88.0 ;
+minPredBG: 70.0 minIOBPredBG: 80.0 minZTGuardBG: 52.0
+ minUAMPredBG: 61.0
+ avgPredBG: 70.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 145 minutes
+naive_eventualBG: 37.0 bgUndershoot: 23.5 zeroTempDuration 240 zeroTempEffect: 91 carbsReq: -5
+IOB 5.804 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 37.0,60m 0.0U/h temp needed; last bolus 14.0m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 2,8, BGI: -0,4, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 3,9, minGuardBG 3,4, IOBpredBG 4,4, UAMpredBG 3,4;  insulinReq -0.79; setting 60m low temp of 0.0U/h. 
+
+========== loop in row 6909 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:25:39.853Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.11
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.09
+dura_ISF by-passed; bg is only 0.0 m at level 192.0
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 14.9 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 14.9 mg/dL per 5m; UAM Duration: 1.2 hours
+EventualBG is 137.0 ;
+minPredBG: 125.0 minIOBPredBG: 125.0 minZTGuardBG: 62.0
+ minUAMPredBG: 135.0
+ avgPredBG: 130.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 240 minutes
+naive_eventualBG: 47.0 bgUndershoot: 13.5 zeroTempDuration 240 zeroTempEffect: 91 carbsReq: -6
+IOB 5.725 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 47.0,30m 0.33U/h temp needed; last bolus 15.0m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 5,0, BGI: -0,4, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 6,9, minGuardBG 7,5, IOBpredBG 6,9, UAMpredBG 7,5; Eventual BG 7,6 >= 5,5,  insulinReq 1.38; maxBolus 0.7; setting 30m low temp of 0.33U/h. Microbolusing 0.7U. 
+
+========== loop in row 7933 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:26:43.579Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.71
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.12
+dura_ISF by-passed; bg is only 0.0 m at level 197.0
+final ISF factor is 1.71 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+Adjusting targets for high BG: min_bg from 81.0 to 80.0; 
+target_bg from 90.0 to 80.0; 
+max_bg from 99.0 to 80.0
+profile.sens: 30.599999999999998, sens: 17.9, CSF: 8.95
+Carb Impact: 16.0 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 16.0 mg/dL per 5m; UAM Duration: 1.3 hours
+EventualBG is 189.0 ;
+minPredBG: 178.0 minIOBPredBG: 168.0 minZTGuardBG: 96.0
+ minUAMPredBG: 189.0
+ avgPredBG: 178.0 COB: 0.0 / 0.0
+BG projected to remain above 4,4 for 240 minutes
+naive_eventualBG: 83.0 bgUndershoot: -23.0 zeroTempDuration 240 zeroTempEffect: 64 carbsReq: -10
+IOB 6.349 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 83.0,0m 0.0U/h temp needed; last bolus 0.9m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 5,3, BGI: -0,3, ISF: 1,0, CR: 2, Target: 4,4, minPredBG 9,9, minGuardBG 10,5, IOBpredBG 9,3, UAMpredBG 10,5; Eventual BG 10,5 >= 4,4,  insulinReq 5.47; maxBolus 0.7. Waiting 2m 5s to microbolus again.adj. req. rate: 11.84 to maxSafeBasal: 3,55, temp 0,35 < 3,55U/hr. 
+
+========== loop in row 8601 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:27:48.250Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.36
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.12
+dura_ISF by-passed; bg is only 0.0 m at level 199.0
+final ISF factor is 1.36 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 22.5, CSF: 11.25
+Carb Impact: 18.3 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 18.3 mg/dL per 5m; UAM Duration: 1.5 hours
+EventualBG is 205.0 ;
+minPredBG: 164.0 minIOBPredBG: 153.0 minZTGuardBG: 72.0
+ minUAMPredBG: 205.0
+ avgPredBG: 179.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 240 minutes
+naive_eventualBG: 57.0 bgUndershoot: 3.5 zeroTempDuration 240 zeroTempEffect: 81 carbsReq: -7
+IOB 6.326 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 57.0,0m 0.0U/h temp needed; last bolus 2.0m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 6,1, BGI: -0,4, ISF: 1,2, CR: 2, Target: 5,0, minPredBG 9,1, minGuardBG 11,4, IOBpredBG 8,5, UAMpredBG 11,4; Eventual BG 11,4 >= 5,5,  insulinReq 3.29; maxBolus 0.7. Waiting 1m 1s to microbolus again.adj. req. rate: 7.48 to maxSafeBasal: 3,55, temp 3,55 >~ req 3,55U/hr. 
+
+========== loop in row 8902 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:28:45.925Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.18
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.1
+dura_ISF by-passed; bg is only 0.0 m at level 197.0
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 17.7 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 17.7 mg/dL per 5m; UAM Duration: 1.6 hours
+EventualBG is 187.0 ;
+minPredBG: 130.0 minIOBPredBG: 130.0 minZTGuardBG: 55.0
+ minUAMPredBG: 187.0
+ avgPredBG: 159.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 240 minutes
+naive_eventualBG: 37.0 bgUndershoot: 23.5 zeroTempDuration 240 zeroTempEffect: 91 carbsReq: -5
+IOB 6.308 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 37.0,30m 0.51U/h temp needed; last bolus 2.9m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 5,9, BGI: -0,4, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 7,2, minGuardBG 10,4, IOBpredBG 7,2, UAMpredBG 10,4; Eventual BG 10,4 >= 5,5,  insulinReq 1.58; maxBolus 0.7; setting 30m low temp of 0.51U/h. Microbolusing 0.7U. 
+
+========== loop in row 9578 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:29:47.265Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.06
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.05
+dura_ISF by-passed; bg is only 5.0 m at level 188.5
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 14.3 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 14.3 mg/dL per 5m; UAM Duration: 1.5 hours
+EventualBG is 148.0 ;
+minPredBG: 109.0 minIOBPredBG: 109.0 minZTGuardBG: 52.0
+ minUAMPredBG: 148.0
+ avgPredBG: 129.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 240 minutes
+naive_eventualBG: 35.0 bgUndershoot: 25.5 zeroTempDuration 240 zeroTempEffect: 91 carbsReq: -5
+IOB 6.237 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 35.0,60m 0.0U/h temp needed; last bolus 4.0m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 4,8, BGI: -0,5, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 6,1, minGuardBG 8,2, IOBpredBG 6,1, UAMpredBG 8,2; Eventual BG 8,2 >= 5,5,  insulinReq 0.75; setting 60m low temp of 0.0U/h. Microbolusing 0.6U. 
+
+========== loop in row 10331 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:30:43.965Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.02
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.0
+dura_ISF by-passed; bg is only 5.0 m at level 191.5
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 7.2 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 7.2 mg/dL per 5m; UAM Duration: 1.1 hours
+EventualBG is 63.0 ;
+minPredBG: 55.0 minIOBPredBG: 55.0 minZTGuardBG: 39.0
+ minUAMPredBG: 55.0
+ avgPredBG: 55.0 COB: 0.0 / 0.0
+minGuardBG 3,1 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 100 minutes
+BG projected to remain above 3,4 for 135 minutes
+naive_eventualBG: 20.0 bgUndershoot: 40.5 zeroTempDuration 135 zeroTempEffect: 51 carbsReq: -1
+---------- Reason --------------------------
+COB: 0, Dev: 2,4, BGI: -0,5, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 3,1, minGuardBG 3,1, IOBpredBG 3,1, UAMpredBG 3,1; minGuardBG 3,1 < 3,4
+
+========== loop in row 10893 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:31:44.486Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.01
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.0
+dura_ISF by-passed; bg is only 5.0 m at level 193.5
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 1.3 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 1.3 mg/dL per 5m; UAM Duration: 0.3 hours
+EventualBG is 39.0 ;
+minPredBG: 40.0 minIOBPredBG: 39.0 minZTGuardBG: 40.0
+ minUAMPredBG: 39.0
+ avgPredBG: 40.0 COB: 0.0 / 0.0
+minGuardBG 1,0 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 70 minutes
+BG projected to remain above 3,4 for 85 minutes
+naive_eventualBG: 21.0 bgUndershoot: 42.5 zeroTempDuration 85 zeroTempEffect: 32 carbsReq: 1
+---------- Reason --------------------------
+COB: 0, Dev: 0,4, BGI: -0,5, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 2,2, minGuardBG 1,0, IOBpredBG 2,2, UAMpredBG 2,2; minGuardBG 1,0 < 3,4
+
+========== loop in row 11483 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:32:42.488Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.0
+bg_ISF adaptation is 1.21
+pp_ISF adaptation by-passed as no rise or too short lived
+dura_ISF by-passed; bg is only 0.0 m at level 189.0
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: -1.7 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: -1.7 mg/dL per 5m; UAM Duration: 0.0 hours
+EventualBG is 69.0 ;
+minPredBG: 40.0 minIOBPredBG: 39.0 minZTGuardBG: 40.0
+ minUAMPredBG: 39.0
+ avgPredBG: 40.0 COB: 0.0 / 0.0
+minGuardBG 0,4 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 60 minutes
+BG projected to remain above 3,4 for 75 minutes
+naive_eventualBG: 22.0 bgUndershoot: 52.5 zeroTempDuration 75 zeroTempEffect: 28 carbsReq: 2
+---------- Reason --------------------------
+COB: 0, Dev: 2,6, BGI: -0,5, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 2,2, minGuardBG 0,4, IOBpredBG 2,2; minGuardBG 0,4 < 3,4 119m left and 0 ~ req 0U/hr: no temp required
+
+========== loop in row 11687 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:33:44.810Z
+---------- Script Debug --------------------
+Activity monitor disabled: Phone seems not to be carried for the last 15m
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 0.99
+bg_ISF adaptation is 1.21
+pp_ISF adaptation by-passed as no rise or too short lived
+dura_ISF by-passed; bg is only 0.0 m at level 187.0
+strongest autoISF factor 1.21 weakened to 1.19 as bg decelerates already
+final ISF factor is 1.19 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.6, CSF: 12.8
+Carb Impact: -1.5 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: -1.5 mg/dL per 5m; UAM Duration: 0.0 hours
+EventualBG is 63.0 ;
+minPredBG: 38.0 minIOBPredBG: 39.0 minZTGuardBG: 38.0
+ minUAMPredBG: 39.0
+ avgPredBG: 38.0 COB: 0.0 / 0.0
+minGuardBG 0,4 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 60 minutes
+BG projected to remain above 3,4 for 70 minutes
+naive_eventualBG: 20.0 bgUndershoot: 53.5 zeroTempDuration 70 zeroTempEffect: 27 carbsReq: 2
+---------- Reason --------------------------
+COB: 0, Dev: 2,4, BGI: -0,5, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 2,1, minGuardBG 0,4, IOBpredBG 2,2; minGuardBG 0,4 < 3,4 118m left and 0 ~ req 0U/hr: no temp required
+
+========== loop in row 11903 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:34:44.186Z
+---------- Script Debug --------------------
+Activity monitor disabled: Phone seems not to be carried for the last 15m
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 0.67
+bg_ISF adaptation is 1.21
+pp_ISF adaptation by-passed as no rise or too short lived
+dura_ISF by-passed; bg is only 0.0 m at level 183.0
+strongest autoISF factor 1.21 weakened to 0.8 as bg decelerates already
+final ISF factor is 0.8 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 38.0, CSF: 19.0
+Carb Impact: 2.7 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 2.7 mg/dL per 5m; UAM Duration: 0.7 hours
+EventualBG is 39.0 ;
+minPredBG: -35.0 minIOBPredBG: 39.0 minZTGuardBG: -35.0
+ minUAMPredBG: 39.0
+ avgPredBG: -35.0 COB: 0.0 / 0.0
+minGuardBG -3,3 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 45 minutes
+BG projected to remain above 3,4 for 55 minutes
+naive_eventualBG: -62.0 bgUndershoot: 122.5 zeroTempDuration 55 zeroTempEffect: 31 carbsReq: 5
+---------- Reason --------------------------
+COB: 0, Dev: 0,9, BGI: -0,7, ISF: 2,1, CR: 2, Target: 5,0, minPredBG -1,9, minGuardBG -3,3, IOBpredBG 2,2, UAMpredBG 2,2; minGuardBG -3,3 < 3,4 117m left and 0 ~ req 0U/hr: no temp required
+
+========== loop in row 12109 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:35:44.180Z
+---------- Script Debug --------------------
+Activity monitor disabled: Phone seems not to be carried for the last 15m
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 0.63
+bg_ISF adaptation is 1.21
+pp_ISF adaptation by-passed as no rise or too short lived
+dura_ISF by-passed; bg is only 0.0 m at level 178.0
+strongest autoISF factor 1.21 weakened to 0.76 as bg decelerates already
+final ISF factor is 0.76 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 40.4, CSF: 20.2
+Carb Impact: 0.6 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 0.6 mg/dL per 5m; UAM Duration: 0.2 hours
+EventualBG is 39.0 ;
+minPredBG: -51.0 minIOBPredBG: 39.0 minZTGuardBG: -51.0
+ minUAMPredBG: 39.0
+ avgPredBG: -51.0 COB: 0.0 / 0.0
+minGuardBG -4,8 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 40 minutes
+BG projected to remain above 3,4 for 45 minutes
+naive_eventualBG: -79.0 bgUndershoot: 146.5 zeroTempDuration 45 zeroTempEffect: 27 carbsReq: 6
+---------- Reason --------------------------
+COB: 0, Dev: 0,2, BGI: -0,8, ISF: 2,2, CR: 2, Target: 5,0, minPredBG -2,8, minGuardBG -4,8, IOBpredBG 2,2, UAMpredBG 2,2; minGuardBG -4,8 < 3,4 116m left and 0 ~ req 0U/hr: no temp required
+
+========== loop in row 12288 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:36:44.653Z
+---------- Script Debug --------------------
+Activity monitor disabled: Phone seems not to be carried for the last 15m
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 0.84
+bg_ISF adaptation is 1.2
+pp_ISF adaptation by-passed as no rise or too short lived
+dura_ISF by-passed; bg is only 0.0 m at level 175.0
+strongest autoISF factor 1.2 weakened to 1.01 as bg decelerates already
+final ISF factor is 1.01 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 30.3, CSF: 15.15
+Carb Impact: -4.7 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: -4.7 mg/dL per 5m; UAM Duration: 0.0 hours
+EventualBG is -4.0 ;
+minPredBG: 5.0 minIOBPredBG: 39.0 minZTGuardBG: 5.0
+ minUAMPredBG: 39.0
+ avgPredBG: 5.0 COB: 0.0 / 0.0
+minGuardBG -2,6 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 35 minutes
+BG projected to remain above 3,4 for 45 minutes
+naive_eventualBG: -15.0 bgUndershoot: 106.5 zeroTempDuration 45 zeroTempEffect: 20 carbsReq: 6
+---------- Reason --------------------------
+COB: 0, Dev: 0,6, BGI: -0,6, ISF: 1,7, CR: 2, Target: 5,0, minPredBG 0,3, minGuardBG -2,6, IOBpredBG 2,2; minGuardBG -2,6 < 3,4 115m left and 0 ~ req 0U/hr: no temp required
+
+========== loop in row 12474 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:37:44.575Z
+---------- Script Debug --------------------
+Activity monitor disabled: Phone seems not to be carried for the last 15m
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 0.88
+bg_ISF adaptation is 1.19
+pp_ISF adaptation by-passed as no rise or too short lived
+dura_ISF by-passed; bg is only 0.0 m at level 172.0
+strongest autoISF factor 1.19 weakened to 1.05 as bg decelerates already
+final ISF factor is 1.05 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 29.0, CSF: 14.5
+Carb Impact: -7.1 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: -7.1 mg/dL per 5m; UAM Duration: 0.0 hours
+EventualBG is 35.0 ;
+minPredBG: 11.0 minIOBPredBG: 39.0 minZTGuardBG: 11.0
+ minUAMPredBG: 39.0
+ avgPredBG: 11.0 COB: 0.0 / 0.0
+minGuardBG -2,9 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 35 minutes
+BG projected to remain above 3,4 for 40 minutes
+naive_eventualBG: -8.0 bgUndershoot: 112.5 zeroTempDuration 40 zeroTempEffect: 17 carbsReq: 7
+---------- Reason --------------------------
+COB: 0, Dev: 2,4, BGI: -0,5, ISF: 1,6, CR: 2, Target: 5,0, minPredBG 0,6, minGuardBG -2,9, IOBpredBG 2,2; minGuardBG -2,9 < 3,4 114m left and 0 ~ req 0U/hr: no temp required
+
+========== loop in row 12655 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:38:45.624Z
+---------- Script Debug --------------------
+Activity monitor disabled: Phone seems not to be carried for the last 15m
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 0.83
+bg_ISF adaptation is 1.19
+pp_ISF adaptation by-passed as no rise or too short lived
+dura_ISF by-passed; bg is only 0.0 m at level 172.0
+strongest autoISF factor 1.19 weakened to 1.0 as bg decelerates already
+final ISF factor is 1.0 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 30.7, CSF: 15.35
+Carb Impact: -4.5 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: -4.5 mg/dL per 5m; UAM Duration: 0.0 hours
+EventualBG is -11.0 ;
+minPredBG: 4.0 minIOBPredBG: 39.0 minZTGuardBG: 4.0
+ minUAMPredBG: 39.0
+ avgPredBG: 4.0 COB: 0.0 / 0.0
+minGuardBG -2,6 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 35 minutes
+BG projected to remain above 3,4 for 45 minutes
+naive_eventualBG: -15.0 bgUndershoot: 106.5 zeroTempDuration 45 zeroTempEffect: 21 carbsReq: 6
+---------- Reason --------------------------
+COB: 0, Dev: 0,2, BGI: -0,6, ISF: 1,7, CR: 2, Target: 5,0, minPredBG 0,2, minGuardBG -2,6, IOBpredBG 2,2; minGuardBG -2,6 < 3,4 113m left and 0 ~ req 0U/hr: no temp required
+
+========== loop in row 12838 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:39:44.605Z
+---------- Script Debug --------------------
+Activity monitor disabled: Phone seems not to be carried for the last 15m
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 0.94
+bg_ISF adaptation is 1.2
+pp_ISF adaptation by-passed as no rise or too short lived
+dura_ISF by-passed; bg is only 5.0 m at level 179.0
+strongest autoISF factor 1.2 weakened to 1.13 as bg decelerates already
+final ISF factor is 1.13 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 27.1, CSF: 13.55
+Carb Impact: 1.3 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 1.3 mg/dL per 5m; UAM Duration: 0.4 hours
+EventualBG is 39.0 ;
+minPredBG: 28.0 minIOBPredBG: 39.0 minZTGuardBG: 28.0
+ minUAMPredBG: 39.0
+ avgPredBG: 28.0 COB: 0.0 / 0.0
+minGuardBG 0,5 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 60 minutes
+BG projected to remain above 3,4 for 70 minutes
+naive_eventualBG: 12.0 bgUndershoot: 51.5 zeroTempDuration 70 zeroTempEffect: 28 carbsReq: 2
+---------- Reason --------------------------
+COB: 0, Dev: 0,4, BGI: -0,5, ISF: 1,5, CR: 2, Target: 5,0, minPredBG 1,6, minGuardBG 0,5, IOBpredBG 2,2, UAMpredBG 2,2; minGuardBG 0,5 < 3,4 112m left and 0 ~ req 0U/hr: no temp required
+
+========== loop in row 13026 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:40:46.454Z
+---------- Script Debug --------------------
+Activity monitor disabled: Phone seems not to be carried for the last 15m
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 0.99
+bg_ISF adaptation is 1.21
+pp_ISF adaptation by-passed as no rise or too short lived
+dura_ISF by-passed; bg is only 5.0 m at level 178.5
+strongest autoISF factor 1.21 weakened to 1.2 as bg decelerates already
+final ISF factor is 1.2 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.5, CSF: 12.75
+Carb Impact: 5.7 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 5.7 mg/dL per 5m; UAM Duration: 1.5 hours
+EventualBG is 69.0 ;
+minPredBG: 56.0 minIOBPredBG: 54.0 minZTGuardBG: 43.0
+ minUAMPredBG: 69.0
+ avgPredBG: 62.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 85 minutes
+BG projected to remain above 3,4 for 120 minutes
+naive_eventualBG: 28.0 bgUndershoot: 32.5 zeroTempDuration 120 zeroTempEffect: 46 carbsReq: -1
+---------- Reason --------------------------
+COB: 0, Dev: 1,9, BGI: -0,5, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 3,1, minGuardBG 3,8, IOBpredBG 3,0, UAMpredBG 3,8; Eventual BG 3,8 < 4,5, setting 120m zero temp.  111m left and 0 ~ req 0U/hr: no temp required
+
+========== loop in row 13204 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:41:47.144Z
+---------- Script Debug --------------------
+Activity monitor disabled: Phone seems not to be carried for the last 15m
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation by-passed as correlation 0.892 is too low
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.05
+dura_ISF by-passed; bg is only 5.0 m at level 179.5
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 9.3 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 9.3 mg/dL per 5m; UAM Duration: 1.6 hours
+EventualBG is 113.0 ;
+minPredBG: 82.0 minIOBPredBG: 82.0 minZTGuardBG: 51.0
+ minUAMPredBG: 113.0
+ avgPredBG: 98.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 240 minutes
+naive_eventualBG: 36.0 bgUndershoot: 24.5 zeroTempDuration 240 zeroTempEffect: 91 carbsReq: -5
+IOB 5.854 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 36.0,60m 0.0U/h temp needed; last bolus 11.8m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 3,1, BGI: -0,5, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 4,6, minGuardBG 6,3, IOBpredBG 4,6, UAMpredBG 6,3; Eventual BG 6,3 >= 5,5,  insulinReq -0.32; setting 60m low temp of 0.0U/h. 
+
+========== loop in row 13398 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:42:46.858Z
+---------- Script Debug --------------------
+Activity monitor disabled: Phone seems not to be carried for the last 15m
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.49
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.07
+dura_ISF by-passed; bg is only 0.0 m at level 186.0
+final ISF factor is 1.49 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 20.5, CSF: 10.25
+Carb Impact: 9.8 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 9.8 mg/dL per 5m; UAM Duration: 1.2 hours
+EventualBG is 127.0 ;
+minPredBG: 118.0 minIOBPredBG: 118.0 minZTGuardBG: 79.0
+ minUAMPredBG: 127.0
+ avgPredBG: 122.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 240 minutes
+naive_eventualBG: 68.0 bgUndershoot: -7.5 zeroTempDuration 240 zeroTempEffect: 74 carbsReq: -8
+IOB 5.769 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 68.0,0m 0.0U/h temp needed; last bolus 12.8m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 3,3, BGI: -0,4, ISF: 1,1, CR: 2, Target: 5,0, minPredBG 6,6, minGuardBG 7,1, IOBpredBG 6,6, UAMpredBG 7,1; Eventual BG 7,1 >= 5,5,  insulinReq 1.37; maxBolus 0.7. Microbolusing 0.7U. adj. req. rate: 3.64 to maxSafeBasal: 3,55, temp 0,00 < 3,55U/hr. 
+
+========== loop in row 14252 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:43:51.441Z
+---------- Script Debug --------------------
+Activity monitor disabled: Phone seems not to be carried for the last 15m
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.31
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.08
+dura_ISF by-passed; bg is only 0.0 m at level 187.0
+final ISF factor is 1.31 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 23.4, CSF: 11.7
+Carb Impact: 12.1 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 12.1 mg/dL per 5m; UAM Duration: 1.3 hours
+EventualBG is 119.0 ;
+minPredBG: 98.0 minIOBPredBG: 98.0 minZTGuardBG: 53.0
+ minUAMPredBG: 119.0
+ avgPredBG: 109.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 240 minutes
+naive_eventualBG: 36.0 bgUndershoot: 24.5 zeroTempDuration 240 zeroTempEffect: 84 carbsReq: -5
+IOB 6.439 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 36.0,60m 0.0U/h temp needed; last bolus 0.9m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 4,0, BGI: -0,5, ISF: 1,3, CR: 2, Target: 5,0, minPredBG 5,4, minGuardBG 6,6, IOBpredBG 5,4, UAMpredBG 6,6; Eventual BG 6,6 >= 5,5,  insulinReq 0.34; setting 60m low temp of 0.0U/h. Waiting 2m 4s to microbolus again.
+
+========== loop in row 14866 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:44:49.883Z
+---------- Script Debug --------------------
+Activity monitor disabled: Phone seems not to be carried for the last 15m
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation by-passed as correlation 0.828 is too low
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.06
+dura_ISF by-passed; bg is only 0.0 m at level 186.0
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 12.3 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 12.3 mg/dL per 5m; UAM Duration: 1.2 hours
+EventualBG is 99.0 ;
+minPredBG: 88.0 minIOBPredBG: 88.0 minZTGuardBG: 43.0
+ minUAMPredBG: 98.0
+ avgPredBG: 93.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 240 minutes
+naive_eventualBG: 25.0 bgUndershoot: 35.5 zeroTempDuration 240 zeroTempEffect: 91 carbsReq: -4
+IOB 6.355 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 25.0,60m 0.0U/h temp needed; last bolus 1.9m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 4,1, BGI: -0,5, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 4,9, minGuardBG 5,4, IOBpredBG 4,9, UAMpredBG 5,4; Eventual BG 5,5 >= 5,5,  insulinReq -0.08; setting 60m low temp of 0.0U/h. Waiting 1m 5s to microbolus again.
+
+========== loop in row 15105 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:45:52.173Z
+---------- Script Debug --------------------
+Activity monitor disabled: Phone seems not to be carried for the last 15m
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.07
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.02
+dura_ISF adaptation is 1.05 because ISF 30.6 did not do it for 10.0m
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 10.8 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 10.8 mg/dL per 5m; UAM Duration: 0.9 hours
+EventualBG is 90.0 ;
+minPredBG: 76.0 minIOBPredBG: 80.0 minZTGuardBG: 43.0
+ minUAMPredBG: 73.0
+ avgPredBG: 76.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 160 minutes
+naive_eventualBG: 25.0 bgUndershoot: 35.5 zeroTempDuration 240 zeroTempEffect: 91 carbsReq: -4
+IOB 6.268 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 25.0,60m 0.0U/h temp needed; last bolus 3.0m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 3,6, BGI: -0,5, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 4,2, minGuardBG 4,1, IOBpredBG 4,4, UAMpredBG 4,1;  insulinReq -0.55; setting 60m low temp of 0.0U/h. 
+
+========== loop in row 15377 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:46:50.958Z
+---------- Script Debug --------------------
+Activity monitor disabled: Phone seems not to be carried for the last 15m
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.01
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.0
+dura_ISF adaptation is 1.05 because ISF 30.6 did not do it for 10.0m
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 7.9 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 7.9 mg/dL per 5m; UAM Duration: 0.8 hours
+EventualBG is 75.0 ;
+minPredBG: 58.0 minIOBPredBG: 65.0 minZTGuardBG: 43.0
+ minUAMPredBG: 51.0
+ avgPredBG: 58.0 COB: 0.0 / 0.0
+minGuardBG 2,8 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 105 minutes
+naive_eventualBG: 27.0 bgUndershoot: 33.5 zeroTempDuration 240 zeroTempEffect: 91 carbsReq: -5
+---------- Reason --------------------------
+COB: 0, Dev: 2,7, BGI: -0,5, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 3,2, minGuardBG 2,8, IOBpredBG 3,6, UAMpredBG 2,8; minGuardBG 2,8 < 3,4
+
+========== loop in row 15977 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:47:49.955Z
+---------- Script Debug --------------------
+Activity monitor disabled: Phone seems not to be carried for the last 15m
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+Parabolic fit extrapolates a minimum of 10,1 in about 8.8 minutes
+acce_ISF adaptation is 1.0
+bg_ISF adaptation is 1.21
+pp_ISF adaptation by-passed as no rise or too short lived
+dura_ISF by-passed; bg is only 5.0 m at level 184.0
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 5.0 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 5.0 mg/dL per 5m; UAM Duration: 0.5 hours
+EventualBG is 58.0 ;
+minPredBG: 44.0 minIOBPredBG: 50.0 minZTGuardBG: 44.0
+ minUAMPredBG: 39.0
+ avgPredBG: 44.0 COB: 0.0 / 0.0
+minGuardBG 1,9 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 85 minutes
+BG projected to remain above 3,4 for 115 minutes
+naive_eventualBG: 28.0 bgUndershoot: 32.5 zeroTempDuration 115 zeroTempEffect: 44 carbsReq: -1
+---------- Reason --------------------------
+COB: 0, Dev: 1,7, BGI: -0,5, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 2,4, minGuardBG 1,9, IOBpredBG 2,8, UAMpredBG 2,2; minGuardBG 1,9 < 3,4
+
+========== loop in row 16568 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:48:47.469Z
+---------- Script Debug --------------------
+Activity monitor disabled: Phone seems not to be carried for the last 15m
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+Parabolic fit extrapolates a minimum of 10,0 in about 25.6 minutes
+acce_ISF adaptation is 1.0
+bg_ISF adaptation is 1.21
+pp_ISF adaptation by-passed as no rise or too short lived
+dura_ISF by-passed; bg is only 5.0 m at level 184.5
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 4.0 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 4.0 mg/dL per 5m; UAM Duration: 0.4 hours
+EventualBG is 54.0 ;
+minPredBG: 46.0 minIOBPredBG: 47.0 minZTGuardBG: 46.0
+ minUAMPredBG: 39.0
+ avgPredBG: 46.0 COB: 0.0 / 0.0
+minGuardBG 1,8 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 80 minutes
+BG projected to remain above 3,4 for 105 minutes
+naive_eventualBG: 30.0 bgUndershoot: 30.5 zeroTempDuration 105 zeroTempEffect: 40 carbsReq: -1
+---------- Reason --------------------------
+COB: 0, Dev: 1,3, BGI: -0,5, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 2,6, minGuardBG 1,8, IOBpredBG 2,6, UAMpredBG 2,2; minGuardBG 1,8 < 3,4 119m left and 0 ~ req 0U/hr: no temp required
+
+========== loop in row 16779 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:49:49.520Z
+---------- Script Debug --------------------
+Activity monitor disabled: Phone seems not to be carried for the last 15m
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+Parabolic fit extrapolates a minimum of 9,9 in about 23.3 minutes
+acce_ISF adaptation is 1.0
+bg_ISF adaptation is 1.21
+pp_ISF adaptation by-passed as no rise or too short lived
+dura_ISF adaptation is 1.08 because ISF 30.6 did not do it for 15.0m
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 4.0 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 4.0 mg/dL per 5m; UAM Duration: 0.5 hours
+EventualBG is 55.0 ;
+minPredBG: 47.0 minIOBPredBG: 48.0 minZTGuardBG: 47.0
+ minUAMPredBG: 39.0
+ avgPredBG: 47.0 COB: 0.0 / 0.0
+minGuardBG 2,0 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 80 minutes
+BG projected to remain above 3,4 for 105 minutes
+naive_eventualBG: 31.0 bgUndershoot: 29.5 zeroTempDuration 105 zeroTempEffect: 40 carbsReq: -1
+---------- Reason --------------------------
+COB: 0, Dev: 1,3, BGI: -0,5, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 2,6, minGuardBG 2,0, IOBpredBG 2,7, UAMpredBG 2,2; minGuardBG 2,0 < 3,4 118m left and 0 ~ req 0U/hr: no temp required
+
+========== loop in row 16990 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:50:48.668Z
+---------- Script Debug --------------------
+Activity monitor disabled: Phone seems not to be carried for the last 15m
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.0
+bg_ISF adaptation is 1.21
+pp_ISF adaptation by-passed as no rise or too short lived
+dura_ISF adaptation is 1.08 because ISF 30.6 did not do it for 15.0m
+strongest autoISF factor 1.21 weakened to 1.21 as bg decelerates already
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.4, CSF: 12.7
+Carb Impact: 6.1 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 6.1 mg/dL per 5m; UAM Duration: 0.8 hours
+EventualBG is 69.0 ;
+minPredBG: 56.0 minIOBPredBG: 61.0 minZTGuardBG: 48.0
+ minUAMPredBG: 52.0
+ avgPredBG: 56.0 COB: 0.0 / 0.0
+minGuardBG 2,9 projected below 3,4 - disabling SMB
+BG projected to remain above 4,5 for 95 minutes
+naive_eventualBG: 33.0 bgUndershoot: 27.5 zeroTempDuration 240 zeroTempEffect: 91 carbsReq: -5
+---------- Reason --------------------------
+COB: 0, Dev: 2,0, BGI: -0,5, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 3,1, minGuardBG 2,9, IOBpredBG 3,4, UAMpredBG 2,9; minGuardBG 2,9 < 3,4 117m left and 0 ~ req 0U/hr: no temp required
+
+========== loop in row 17190 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:51:49.444Z
+---------- Script Debug --------------------
+Activity monitor disabled: Phone seems not to be carried for the last 15m
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+Parabolic fit extrapolates a minimum of 10,1 in about 0.8 minutes
+acce_ISF adaptation is 1.0
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.0
+dura_ISF adaptation is 1.1 because ISF 30.6 did not do it for 20.0m
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 8.1 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 8.1 mg/dL per 5m; UAM Duration: 1.0 hours
+EventualBG is 84.0 ;
+minPredBG: 76.0 minIOBPredBG: 76.0 minZTGuardBG: 51.0
+ minUAMPredBG: 76.0
+ avgPredBG: 76.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 125 minutes
+naive_eventualBG: 36.0 bgUndershoot: 24.5 zeroTempDuration 240 zeroTempEffect: 91 carbsReq: -5
+IOB 5.755 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 36.0,60m 0.0U/h temp needed; last bolus 8.9m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 2,7, BGI: -0,5, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 4,2, minGuardBG 4,2, IOBpredBG 4,2, UAMpredBG 4,2;  insulinReq -0.55; setting 60m low temp of 0.0U/h. 
+
+========== loop in row 17379 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:52:49.110Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.0
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.01
+dura_ISF adaptation is 1.05 because ISF 30.6 did not do it for 10.0m
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 10.7 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 10.7 mg/dL per 5m; UAM Duration: 1.4 hours
+EventualBG is 117.0 ;
+minPredBG: 94.0 minIOBPredBG: 94.0 minZTGuardBG: 55.0
+ minUAMPredBG: 117.0
+ avgPredBG: 106.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 240 minutes
+naive_eventualBG: 41.0 bgUndershoot: 19.5 zeroTempDuration 240 zeroTempEffect: 91 carbsReq: -6
+IOB 5.669 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 41.0,60m 0.0U/h temp needed; last bolus 9.9m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 3,6, BGI: -0,5, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 5,2, minGuardBG 6,5, IOBpredBG 5,2, UAMpredBG 6,5; Eventual BG 6,5 >= 5,5,  insulinReq 0.16; setting 60m low temp of 0.0U/h. Microbolusing 0.1U. 
+
+========== loop in row 18031 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:53:44.959Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.03
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.02
+dura_ISF adaptation is 1.05 because ISF 30.6 did not do it for 10.0m
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 11.8 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 11.8 mg/dL per 5m; UAM Duration: 1.8 hours
+EventualBG is 156.0 ;
+minPredBG: 107.0 minIOBPredBG: 102.0 minZTGuardBG: 57.0
+ minUAMPredBG: 156.0
+ avgPredBG: 129.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 240 minutes
+naive_eventualBG: 42.0 bgUndershoot: 18.5 zeroTempDuration 240 zeroTempEffect: 91 carbsReq: -6
+IOB 5.688 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 42.0,60m 0.0U/h temp needed; last bolus 0.8m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 3,9, BGI: -0,5, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 5,9, minGuardBG 8,7, IOBpredBG 5,7, UAMpredBG 8,7; Eventual BG 8,7 >= 5,5,  insulinReq 0.67; setting 60m low temp of 0.0U/h. Waiting 2m 9s to microbolus again.
+
+========== loop in row 18242 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:54:51.381Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.01
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.02
+dura_ISF adaptation is 1.05 because ISF 30.6 did not do it for 10.0m
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 12.0 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 12.0 mg/dL per 5m; UAM Duration: 3.0 hours
+EventualBG is 250.0 ;
+minPredBG: 132.0 minIOBPredBG: 106.0 minZTGuardBG: 59.0
+ minUAMPredBG: 205.0
+ avgPredBG: 178.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 240 minutes
+naive_eventualBG: 44.0 bgUndershoot: 16.5 zeroTempDuration 240 zeroTempEffect: 91 carbsReq: -6
+IOB 5.593 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 44.0,30m 0.0U/h temp needed; last bolus 2.0m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 4,0, BGI: -0,5, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 7,3, minGuardBG 10,5, IOBpredBG 5,9, UAMpredBG 13,9; Eventual BG 13,9 >= 5,5,  insulinReq 1.66; maxBolus 0.7; setting 30m low temp of 0.0U/h. Waiting 1m 3s to microbolus again.
+
+========== loop in row 18436 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:55:53.100Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.01
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.02
+dura_ISF adaptation is 1.1 because ISF 30.6 did not do it for 20.0m
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 11.8 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 11.8 mg/dL per 5m; UAM Duration: 3.0 hours
+EventualBG is 248.0 ;
+minPredBG: 133.0 minIOBPredBG: 107.0 minZTGuardBG: 61.0
+ minUAMPredBG: 203.0
+ avgPredBG: 178.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 240 minutes
+naive_eventualBG: 47.0 bgUndershoot: 13.5 zeroTempDuration 240 zeroTempEffect: 91 carbsReq: -6
+IOB 5.504 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 47.0,30m 0.0U/h temp needed; last bolus 3.0m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 3,9, BGI: -0,5, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 7,4, minGuardBG 10,4, IOBpredBG 5,9, UAMpredBG 13,8; Eventual BG 13,8 >= 5,5,  insulinReq 1.7; maxBolus 0.7; setting 30m low temp of 0.0U/h. Microbolusing 0.7U. 
+
+========== loop in row 18627 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:57:51.975Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.04
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.02
+dura_ISF adaptation is 1.08 because ISF 30.6 did not do it for 15.0m
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 12.3 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 12.3 mg/dL per 5m; UAM Duration: 3.0 hours
+EventualBG is 264.0 ;
+minPredBG: 156.0 minIOBPredBG: 117.0 minZTGuardBG: 67.0
+ minUAMPredBG: 213.0
+ avgPredBG: 191.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 240 minutes
+naive_eventualBG: 54.0 bgUndershoot: 6.5 zeroTempDuration 240 zeroTempEffect: 91 carbsReq: -7
+IOB 5.333 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 54.0,30m 0.36U/h temp needed; last bolus 5.0m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 4,1, BGI: -0,5, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 8,7, minGuardBG 10,7, IOBpredBG 6,5, UAMpredBG 14,7; Eventual BG 14,7 >= 5,5,  insulinReq 2.61; maxBolus 0.7; setting 30m low temp of 0.36U/h. Microbolusing 0.7U. 
+
+========== loop in row 19573 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:58:56.100Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.07
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.02
+dura_ISF adaptation is 1.08 because ISF 30.6 did not do it for 15.0m
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 12.7 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 12.7 mg/dL per 5m; UAM Duration: 3.0 hours
+EventualBG is 258.0 ;
+minPredBG: 136.0 minIOBPredBG: 105.0 minZTGuardBG: 57.0
+ minUAMPredBG: 214.0
+ avgPredBG: 182.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 240 minutes
+naive_eventualBG: 41.0 bgUndershoot: 19.5 zeroTempDuration 240 zeroTempEffect: 91 carbsReq: -6
+IOB 5.947 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 41.0,60m 0.0U/h temp needed; last bolus 0.9m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 4,2, BGI: -0,5, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 7,6, minGuardBG 10,8, IOBpredBG 5,8, UAMpredBG 14,3; Eventual BG 14,3 >= 5,5,  insulinReq 1.82; maxBolus 0.7; setting 60m low temp of 0.0U/h. Waiting 2m 4s to microbolus again.
+
+========== loop in row 20182 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:59:55.434Z
+---------- Script Debug --------------------
+Activity monitor disabled inactivity detection: sleeping hours
+Sensitivity ratio unchanged: 1.0
+Autosens ratio: 1.0; 
+Basal unchanged: 0.9;
+ISF unchanged: 30.6
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% not modulated
+Loop allows AAPS power level
+SMB delivery ratio limited by maximum value 0.8
+acce_ISF adaptation is 1.09
+bg_ISF adaptation is 1.21
+pp_ISF adaptation is 1.03
+dura_ISF adaptation is 1.08 because ISF 30.6 did not do it for 15.0m
+final ISF factor is 1.21 
+----------------------------------
+end AutoISF
+----------------------------------
+SMB enabled due to enableSMB_always
+min_bg unchanged: 81.0; 
+target_bg unchanged: 90.0; 
+max_bg unchanged: 99.0
+profile.sens: 30.599999999999998, sens: 25.3, CSF: 12.65
+Carb Impact: 14.2 mg/dL per 5m; CI Duration: 0.0 hours; remaining CI (~2h peak): 0.0 mg/dL per 5m
+UAM Impact: 14.2 mg/dL per 5m; UAM Duration: 3.0 hours
+EventualBG is 288.0 ;
+minPredBG: 147.0 minIOBPredBG: 118.0 minZTGuardBG: 61.0
+ minUAMPredBG: 231.0
+ avgPredBG: 203.0 COB: 0.0 / 0.0
+BG projected to remain above 4,5 for 240 minutes
+naive_eventualBG: 45.0 bgUndershoot: 15.5 zeroTempDuration 240 zeroTempEffect: 91 carbsReq: -6
+IOB 5.86 > COB 0.0; mealInsulinReq = 0.0
+profile.maxUAMSMBBasalMinutes: 30 profile.current_basal: 0.9
+naive_eventualBG 45.0,30m 0.66U/h temp needed; last bolus 1.9m ago; maxBolus: 0.7
+---------- Reason --------------------------
+COB: 0, Dev: 4,7, BGI: -0,5, ISF: 1,4, CR: 2, Target: 5,0, minPredBG 8,2, minGuardBG 11,0, IOBpredBG 6,6, UAMpredBG 16,0; Eventual BG 16,0 >= 5,5,  insulinReq 2.25; maxBolus 0.7; setting 30m low temp of 0.66U/h. Waiting 1m 5s to microbolus again.
+END

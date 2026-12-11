@@ -1,0 +1,59 @@
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:54:38 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.7.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:54:39 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:54:41 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.9.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:54:43 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.0.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:54:44 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.1.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:54:46 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.2.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:54:48 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.3.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:54:49 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.4.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:54:51 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.5.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:54:53 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.6.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:54:55 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.7.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:54:56 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.8.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:54:58 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.9.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:55:00 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.10.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:55:02 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.11.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:55:03 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.12.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:55:05 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.13.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:55:07 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.14.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:55:08 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.15.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:55:10 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.16.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:55:12 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.17.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:55:13 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.18.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:55:15 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.19.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:55:17 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.20.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:55:18 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.21.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:55:20 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.22.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:55:21 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.23.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:55:23 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.24.zip
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 14:55:24 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-11_00-00-03_.25.zip
+END

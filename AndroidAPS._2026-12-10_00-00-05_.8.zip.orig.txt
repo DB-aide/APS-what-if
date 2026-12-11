@@ -1,0 +1,45 @@
+AAPS scan from AAPS Logfile for SMB comparison created on Fri, 11 Dec 2026 17:50:48 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip
+
+========== loop in row 927 ========== of logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip
+  created at= 2026-12-10T03:26:55.147Z
+---------- Script Debug --------------------
+---------- Reason --------------------------
+COB: 0, Dev: 0,2, BGI: -0,0, ISF: 1,5, CR: 3,3, Target: 5,1, minPredBG 5,4, minGuardBG 5,4, IOBpredBG 5,5, UAMpredBG 5,4; 5,6-5,4 in range: no temp required; setting current basal of 0.95 as temp. . Setting neutral temp basal of 0.9500000000000001U/hr
+
+========== loop in row 5070 ========== of logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip
+  created at= 2026-12-10T03:31:57.496Z
+---------- Script Debug --------------------
+---------- Reason --------------------------
+COB: 0, Dev: 1,4, BGI: -0,0, ISF: 1,5, CR: 3,3, Target: 4,8, minPredBG 8,0, minGuardBG 6,1, IOBpredBG 7,0, UAMpredBG 9,8; Eventual BG 9,8 >= 5,7, adj. req. rate: 5.33 to maxSafeBasal: 3,3, no temp, setting 3,3U/hr.
+
+========== loop in row 9458 ========== of logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip
+  created at= 2026-12-10T03:37:01.844Z
+---------- Script Debug --------------------
+---------- Reason --------------------------
+COB: 0, Dev: 0,3, BGI: -0,0, ISF: 1,5, CR: 3,3, Target: 4,8, minPredBG 5,7, minGuardBG 5,6, IOBpredBG 5,8, UAMpredBG 5,6; Eventual BG 5,8 >= 5,7, temp 3,30 >~ req 2,13U/hr.
+
+========== loop in row 13647 ========== of logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip
+  created at= 2026-12-10T03:42:04.024Z
+---------- Script Debug --------------------
+---------- Reason --------------------------
+COB: 0, Dev: 0,0, BGI: -0,0, ISF: 1,5, CR: 3,3, Target: 5,1, minPredBG 4,4, minGuardBG 3,6, IOBpredBG 3,6; minGuardBG 3,6 < 4,1
+
+========== loop in row 18065 ========== of logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip
+  created at= 2026-12-10T03:47:06.589Z
+---------- Script Debug --------------------
+---------- Reason --------------------------
+COB: 0, Dev: -0,4, BGI: -0,0, ISF: 1,5, CR: 3,3, Target: 5,1, minPredBG 3,2, minGuardBG 3,0, IOBpredBG 3,0; minGuardBG 3,0 < 4,1
+
+========== loop in row 21806 ========== of logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip
+  created at= 2026-12-10T03:51:09.888Z
+---------- Script Debug --------------------
+---------- Reason --------------------------
+COB: 0, Dev: -0,7, BGI: -0,0, ISF: 1,5, CR: 3,3, Target: 5,1, minPredBG 3,7, minGuardBG 3,5, IOBpredBG 3,5; minGuardBG 3,5 < 4,1 86m left and 0 ~ req 0U/hr: no temp required
+
+========== loop in row 25936 ========== of logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip
+  created at= 2026-12-10T03:56:12.747Z
+---------- Script Debug --------------------
+---------- Reason --------------------------
+COB: 0, Dev: -0,6, BGI: -0,0, ISF: 1,5, CR: 3,3, Target: 5,1, minPredBG 4,3, minGuardBG 4,3, IOBpredBG 4,3; Eventual BG 4,0 < 4,4, setting 30m zero temp.  81m left and 0 ~ req 0U/hr: no temp required
+END

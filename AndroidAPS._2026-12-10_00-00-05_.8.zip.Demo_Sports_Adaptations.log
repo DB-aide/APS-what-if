@@ -1,0 +1,98 @@
+==================================================================
+Echo of software versions used
+------------------------------------------------------------------
+ emulator home directory       /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/
+ dated: 2026-01-04 12:00       module name: emulator_GUI.py
+ dated: 2026-03-10 22:20       module name: emulator_core.py
+ dated: 2026-01-05 10:50       module name: determine_basal.py
+------------------------------------------------------------------
+Echo of execution parameters used
+------------------------------------------------------------------
+Logfile(s) to scan    /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip
+Output options        All/-pred/-flowchart/LIST
+Decimal symbol        ,
+Start of time window  2000-01-01T00:00:00Z (default)
+End of time window    2099-12-31T23:59:59Z (default)
+==================================================================
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 17:50:48 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip
+
+loop execution in row=927 of logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip at= 2026-12-10T03:26:55.147Z
+edited old value of False in profile with enable_autoISF=False
+edited old value of 0.5 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 79.3 in profile with min_bg=101
+edited old value of 102.7 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of False in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=5070 of logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip at= 2026-12-10T03:31:57.496Z
+edited old value of False in profile with enable_autoISF=False
+edited old value of 0.5 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 79.3 in profile with min_bg=101
+edited old value of 102.7 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of False in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=9458 of logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip at= 2026-12-10T03:37:01.844Z
+edited old value of False in profile with enable_autoISF=False
+edited old value of 0.5 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 79.3 in profile with min_bg=101
+edited old value of 102.7 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of False in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=13647 of logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip at= 2026-12-10T03:42:04.024Z
+edited old value of False in profile with enable_autoISF=False
+edited old value of 0.5 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 79.3 in profile with min_bg=101
+edited old value of 102.7 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of False in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=18065 of logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip at= 2026-12-10T03:47:06.589Z
+edited old value of False in profile with enable_autoISF=False
+edited old value of 0.5 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 79.3 in profile with min_bg=101
+edited old value of 102.7 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of False in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=21806 of logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip at= 2026-12-10T03:51:09.888Z
+edited old value of False in profile with enable_autoISF=False
+edited old value of 0.5 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 79.3 in profile with min_bg=101
+edited old value of 102.7 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of False in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=25936 of logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip at= 2026-12-10T03:56:12.747Z
+edited old value of False in profile with enable_autoISF=False
+edited old value of 0.5 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 79.3 in profile with min_bg=101
+edited old value of 102.7 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of False in profile with allowSMB_with_high_temptarget=False
+END

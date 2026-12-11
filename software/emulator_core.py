@@ -22,6 +22,141 @@ import determine_basal as detSMB
 from determine_basal import my_ce_file
 #from emulator_batch import eleList
 
+
+def _kotlin_matching_delimiter(text: str, opening: int, left: str, right: str) -> int:
+    depth = 0
+    quote = ''
+    escaped = False
+    for index in range(opening, len(text)):
+        char = text[index]
+        if quote:
+            if escaped:
+                escaped = False
+            elif char == '\\':
+                escaped = True
+            elif char == quote:
+                quote = ''
+            continue
+        if char in ("'", '"'):
+            quote = char
+        elif char == left:
+            depth += 1
+        elif char == right:
+            depth -= 1
+            if depth == 0:
+                return index
+    raise ValueError(f"Unclosed {left!r} in Kotlin log value")
+
+
+def _kotlin_top_level_commas(text: str):
+    depth = 0
+    quote = ''
+    escaped = False
+    for index, char in enumerate(text):
+        if quote:
+            if escaped:
+                escaped = False
+            elif char == '\\':
+                escaped = True
+            elif char == quote:
+                quote = ''
+            continue
+        if char in ("'", '"'):
+            quote = char
+        elif char in '([{':
+            depth += 1
+        elif char in ')]}':
+            depth -= 1
+        elif char == ',' and depth == 0:
+            yield index
+
+
+def _split_kotlin_values(text: str, field_separator: bool = False) -> list[str]:
+    parts = []
+    start = 0
+    for index in _kotlin_top_level_commas(text):
+        if field_separator and not re.match(r"\s*[A-Za-z_]\w*\s*=", text[index + 1:]):
+            continue
+        parts.append(text[start:index].strip())
+        start = index + 1
+    parts.append(text[start:].strip())
+    return [part for part in parts if part]
+
+
+def _parse_kotlin_value(value: str):
+    value = value.strip()
+    if value == 'null':
+        return None
+    if value == 'true':
+        return True
+    if value == 'false':
+        return False
+    if re.fullmatch(r"[-+]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][-+]?\d+)?", value):
+        number = float(value) if any(char in value for char in '.eE') else int(value)
+        return number
+    if value.startswith('[') and value.endswith(']'):
+        return [_parse_kotlin_value(part) for part in _split_kotlin_values(value[1:-1])]
+    if re.match(r"^[A-Za-z_]\w*\s*\(", value):
+        return _parse_kotlin_data_class(value)
+    if len(value) >= 2 and value[0] == value[-1] and value[0] in ("'", '"'):
+        return value[1:-1]
+    return value
+
+
+def _parse_kotlin_data_class(value: str) -> dict:
+    value = value.strip()
+    match = re.match(r"^[A-Za-z_]\w*\s*\(", value)
+    if not match:
+        raise ValueError("Expected a Kotlin data-class value")
+    opening = value.find('(', match.start())
+    closing = _kotlin_matching_delimiter(value, opening, '(', ')')
+    if value[closing + 1:].strip():
+        raise ValueError("Unexpected content after Kotlin data-class value")
+    fields = {}
+    for field in _split_kotlin_values(value[opening + 1:closing], field_separator=True):
+        key, separator, raw_value = field.partition('=')
+        if not separator:
+            raise ValueError(f"Malformed Kotlin data-class field: {field!r}")
+        fields[key.strip()] = _parse_kotlin_value(raw_value)
+    return fields
+
+
+def _parse_kotlin_iob_array(value: str) -> list[dict]:
+    records = []
+    offset = 0
+    while True:
+        match = re.search(r"\bIobTotal\s*\(", value[offset:])
+        if not match:
+            break
+        start = offset + match.start()
+        opening = value.find('(', start)
+        closing = _kotlin_matching_delimiter(value, opening, '(', ')')
+        records.append(_parse_kotlin_data_class(value[start:closing + 1]))
+        offset = closing + 1
+    if not records:
+        raise ValueError("No IobTotal records found")
+    return records
+
+
+def _parse_aaps4_result(value: str) -> dict:
+    result = _parse_kotlin_data_class(value[value.find('RT('):])
+    for key in ('timestamp', 'deliverAt'):
+        timestamp = result.get(key)
+        if isinstance(timestamp, (int, float)):
+            result[key] = datetime.datetime.fromtimestamp(
+                timestamp / 1000, tz=timezone.utc
+            ).isoformat(timespec='milliseconds').replace('+00:00', 'Z')
+    for key in ('rate', 'carbsReq', 'carbsReqWithin', 'variable_sens'):
+        if result.get(key) is None:
+            result.pop(key, None)
+    if isinstance(result.get('predBGs'), dict):
+        result['predBGs'] = {
+            key: value for key, value in result['predBGs'].items()
+            if value is not None
+        }
+    return result
+
+
 # Parser debug logging (set to True to enable)
 parser_debug = True
 parser_debug_file = '/tmp/emulator_parser_debug.log'
@@ -1102,45 +1237,49 @@ def featured(Option):
     return OK
 
 def get_glucose_status(lcount, st) :                    # key = 80
-    key = 'GlucoseStatusAutoIsf'
-    wo = st.find('(')
-    if wo>0:        # APS3.3.3.0-dev-b after separating out the parabola fit?
-        Curly= st[wo:]
-    #else:
-    #    key = 'GlucoseStatusJson'
-    #    wo = st.find(key)
-    #    if wo>0:        # APS3.3-dev format
-    #        Curly= st[wo+len(key):]
-    #    else:
-    #        key = 'GlucoseStatus'
-    #        wo = st.find(key)
-    #        if wo>0:        # APS3.3-dev format
-    #            Curly= st[wo+len(key):]
-    #        else:
     global glucose_status
     global bg, bgTime, deltas
     global newLoop
     newLoop = True
-    #print('vorher: ', Curly+'/')
-    if Curly[0]=='(':       # Milos new non-json format
-        if Curly[-1] != ')':     Curly  = Curly[:-1]
-        Curly = ' ' + Curly[1:-1].replace('=', '":')
-        Curly = Curly.replace(' ', '"')
-        Curly = Curly.replace('shortAvgDelta', 'short_avgdelta')
-        Curly = Curly.replace('longAvgDelta', 'long_avgdelta')
-        Curly = Curly.replace('duraISFminutes', 'dura_ISF_minutes')
-        Curly = Curly.replace('duraISFaverage', 'dura_ISF_average')
-        Curly = Curly.replace('parabolaMinutes', 'parabola_fit_minutes')
-        Curly = Curly.replace('deltaPl', 'parabola_fit_last_delta')
-        Curly = Curly.replace('deltaPn', 'parabola_fit_next_delta')
-        Curly = Curly.replace('corrSqu', 'parabola_fit_correlation')
-        Curly = Curly.replace('a0', 'parabola_fit_a0')
-        Curly = Curly.replace('a1', 'parabola_fit_a1')
-        Curly = Curly.replace('a2', 'parabola_fit_a2')
-        Curly = Curly.replace('bgAcceleration', 'bg_acceleration')
-        Curly = '{' + Curly + '}'
-        #print('nachher:', Curly)
-    glucose_status = json.loads(Curly)
+    if AAPS_Version == '4.0':
+        start = st.find('GlucoseStatus')
+        glucose_status = _parse_kotlin_data_class(st[start:])
+        for source, target in (
+            ('shortAvgDelta', 'short_avgdelta'),
+            ('longAvgDelta', 'long_avgdelta'),
+            ('duraISFminutes', 'dura_ISF_minutes'),
+            ('duraISFaverage', 'dura_ISF_average'),
+            ('parabolaMinutes', 'parabola_fit_minutes'),
+            ('deltaPl', 'parabola_fit_last_delta'),
+            ('deltaPn', 'parabola_fit_next_delta'),
+            ('corrSqu', 'parabola_fit_correlation'),
+            ('bgAcceleration', 'bg_acceleration'),
+        ):
+            if source in glucose_status:
+                glucose_status[target] = glucose_status.pop(source)
+    else:
+        wo = st.find('(')
+        if wo > 0:        # APS3.3.3.0-dev-b after separating out the parabola fit?
+            Curly = st[wo:]
+        if Curly[0] == '(':       # Milos new non-json format
+            if Curly[-1] != ')':
+                Curly = Curly[:-1]
+            Curly = ' ' + Curly[1:-1].replace('=', '":')
+            Curly = Curly.replace(' ', '"')
+            Curly = Curly.replace('shortAvgDelta', 'short_avgdelta')
+            Curly = Curly.replace('longAvgDelta', 'long_avgdelta')
+            Curly = Curly.replace('duraISFminutes', 'dura_ISF_minutes')
+            Curly = Curly.replace('duraISFaverage', 'dura_ISF_average')
+            Curly = Curly.replace('parabolaMinutes', 'parabola_fit_minutes')
+            Curly = Curly.replace('deltaPl', 'parabola_fit_last_delta')
+            Curly = Curly.replace('deltaPn', 'parabola_fit_next_delta')
+            Curly = Curly.replace('corrSqu', 'parabola_fit_correlation')
+            Curly = Curly.replace('a0', 'parabola_fit_a0')
+            Curly = Curly.replace('a1', 'parabola_fit_a1')
+            Curly = Curly.replace('a2', 'parabola_fit_a2')
+            Curly = Curly.replace('bgAcceleration', 'bg_acceleration')
+            Curly = '{' + Curly + '}'
+        glucose_status = json.loads(Curly)
     glucose_status['row'] = lcount
     #print('entered glucose_status for row='+str(lcount)+'  loop_mills='+'loop_mills[-1]' + '  total count='+str(len(bg))+' with\n '+Curly)
     #print('\n\n'+str(glucose_status))
@@ -1205,10 +1344,12 @@ def get_iob_data(lcount, st, log, stampStr) :           # key = 81
     global iob_data, utcOffset
     global activity
     global AAPS_Version
-    if AAPS_Version != '3.3' and st.find('netbasalinsulin')>0:
+    if AAPS_Version not in ('3.3', '4.0') and st.find('netbasalinsulin')>0:
         AAPS_Version = '3.3'    # missed other sings
         return                  # wait for DATABASE RECORD
-    if AAPS_Version == '3.3':     
+    if AAPS_Version == '4.0':
+        iob_array = _parse_kotlin_iob_array(st)
+    elif AAPS_Version == '3.3':
         Curly = st
     else:        
         key = 'CurrentTemp'
@@ -1240,7 +1381,8 @@ def get_iob_data(lcount, st, log, stampStr) :           # key = 81
             Curly = '[{' + Curly + '}]'
             #print('nachher:', Curly[:170])
             #print('400-420:/'+ Curly[:420] +'/')
-    iob_array = json.loads(Curly)
+    if AAPS_Version != '4.0':
+        iob_array = json.loads(Curly)
     iob_data = {}
     iob_data['typeof']  = 'dummy'                       # may be anything
     # get first record as current iob
@@ -1265,16 +1407,25 @@ def get_iob_data(lcount, st, log, stampStr) :           # key = 81
             else:
                 activity[-1] = (act*1000)
         elif ele == 'time':
-            if AAPS_Version != '3.3':
-                #print('\niob time: '+ rec_0[ele][11:19], ' loop time:'+ stampStr)
+            if AAPS_Version == '4.0' and isinstance(rec_0[ele], (int, float)):
+                utc_time = datetime.datetime.fromtimestamp(
+                    rec_0[ele] / 1000, tz=timezone.utc
+                )
+                hourOffset = int(stampStr[0:2]) - utc_time.hour
+                minuteOffset = int(stampStr[3:5]) - utc_time.minute
+                utcOffset = round(hourOffset + minuteOffset / 60, 0)
+                if utcOffset > 13:
+                    utcOffset -= 24
+                elif utcOffset < -12:
+                    utcOffset += 24
+            elif AAPS_Version != '3.3' and isinstance(rec_0[ele], str):
                 hourOffset = eval('1' + stampStr[0:2]+ '-1' + rec_0[ele][11:13])
                 minuteOffset = eval('1' + stampStr[3:5] + '-1' + rec_0[ele][14:16])
                 utcOffset = round(hourOffset + minuteOffset/60, 0)
-                if   utcOffset >13:     utcOffset -= 24
-                elif utcOffset<-12:     utcOffset += 24
-                #print('\niob time: '+ rec_0[ele][11:19], ' loop time:'+ stampStr, ' UTC offset: '+str(utcOffset))
-                #print('in get_iob_data', str(type('utcOffset')))
-                pass
+                if utcOffset > 13:
+                    utcOffset -= 24
+                elif utcOffset < -12:
+                    utcOffset += 24
     iob_data['iobArray']= iob_array
     iob_data['utcOffset'] = utcOffset
     #print ('preliminary iob data json -->       '+str(lcount) +' : '+ str(iob_data))
@@ -1285,7 +1436,11 @@ def get_iob_data(lcount, st, log, stampStr) :           # key = 81
 
 def get_currenttemp(lcount, st) :                       # key = 82
     if not newLoop: return
-    if AAPS_Version == '3.3':  
+    global currenttemp
+    if AAPS_Version == '4.0':
+        Curly = st[st.find('CurrentTemp'):]
+        currenttemp = _parse_kotlin_data_class(Curly)
+    elif AAPS_Version == '3.3':
         Curly = st
     else:        
         key = 'CurrentTemp'
@@ -1294,19 +1449,14 @@ def get_currenttemp(lcount, st) :                       # key = 82
             Curly= st[wo+len(key):]
         else:
             Curly = st[16:]
-    global currenttemp
-    #print('vorher: ', Curly)
-    if Curly[0]=='(':       # Milos new non-json format
-        #print('step 0:', Curly[len(Curly)-1:])
-        if Curly[-1] != ')':     Curly  = Curly[:-1]
-        #print('step 1:', Curly)
-        Curly = ' ' + Curly[1:-1].replace('=', '":')
-        #print('step 2:', Curly)
-        Curly = Curly.replace(' ', '"')
-        #print('step 3:', Curly)
-        Curly = '{' + Curly + '}'
-        #print('nachher:', Curly)
-    currenttemp = json.loads(Curly)
+    if AAPS_Version != '4.0':
+        if Curly[0]=='(':       # Milos new non-json format
+            if Curly[-1] != ')':
+                Curly = Curly[:-1]
+            Curly = ' ' + Curly[1:-1].replace('=', '":')
+            Curly = Curly.replace(' ', '"')
+            Curly = '{' + Curly + '}'
+        currenttemp = json.loads(Curly)
     currenttemp["typeof"] ="dummy"                      # may be anything
     currenttemp["row"] = lcount
     #print ('currenttemp json -->    '+str(currenttemp))
@@ -1324,10 +1474,16 @@ def getCalibrationJson(Curly, lcount):
     pass
     
 def get_profile(lcount, st) :                           # key = 83
+    global profile, profISF
+    global origTarLow, origTarHig, emulTarLow, emulTarHig
     global newLoop
     if not newLoop : return
     #print(AAPS_Version, st)
-    if AAPS_Version == '3.3':
+    if AAPS_Version == '4.0':
+        am_json = {}
+        Curly = st[st.find('OapsProfile'):]
+        profile = _parse_kotlin_data_class(Curly)
+    elif AAPS_Version == '3.3':
         Curly = st
         #print(activityMonitorCurly)
         am_json = json.loads(activityMonitorCurly)
@@ -1339,10 +1495,8 @@ def get_profile(lcount, st) :                           # key = 83
             Curly= st[wo+len(key):]
         else:
             Curly = st[16:]
-    global profile, profISF
-    global origTarLow, origTarHig, emulTarLow, emulTarHig
     #print('\nvorher: ', Curly)
-    if Curly[0]=='(':       # Milos new non-json format
+    if AAPS_Version != '4.0' and Curly[0]=='(':       # Milos new non-json format
         if Curly[-1] != ')':     Curly  = Curly[:-1]
         Curly = ' ' + Curly[1:-1].replace('=', '":')
         Curly = Curly.replace(' ', '"')
@@ -1353,7 +1507,8 @@ def get_profile(lcount, st) :                           # key = 83
         Curly = '{' + Curly + '}'
         #print('\nnachher:', Curly)
         #print('char 5:', Curly[.10])  #, str(chr(Curly[948])))
-    profile = json.loads(Curly)
+    if AAPS_Version != '4.0':
+        profile = json.loads(Curly)
     for ele in am_json:
             profile[ele] = am_json[ele]
     for ele in calibrationJson:
@@ -1370,7 +1525,8 @@ def get_profile(lcount, st) :                           # key = 83
     # unknown source, use apparent default:
     profile['remainingCarbsFraction'] = 1
     #profile['temptargetSet'] = True                    # historical logfiles say FALSE             !!!!!!!!!!!!!!!!
-    profile['sensitivity_raises_target'] = False        # missing from historical logfiles          !!!!!!!!!!!!!!!!
+    if AAPS_Version != '4.0':
+        profile['sensitivity_raises_target'] = False    # missing from historical logfiles
     if len(origTarLow)==len(loop_mills) :               # start next iteration
         origTarLow.append(profile['min_bg'])
         emulTarLow.append(origTarLow[-1])
@@ -1390,7 +1546,11 @@ def get_profile(lcount, st) :                           # key = 83
 
 def get_meal_data(lcount, st) :                         # key = 84
     if not newLoop: return
-    if AAPS_Version == '3.3':     
+    global meal_data
+    if AAPS_Version == '4.0':
+        Curly = st[st.find('MealData'):]
+        meal_data = _parse_kotlin_data_class(Curly)
+    elif AAPS_Version == '3.3':
         Curly = st
     else:
         key = 'MealData'
@@ -1399,15 +1559,15 @@ def get_meal_data(lcount, st) :                         # key = 84
             Curly= st[wo+len(key):]
         else:
             Curly = st[16:]
-    global meal_data
     #print('vorher: ', Curly)
-    if Curly[0]=='(':       # Milos new non-json format
+    if AAPS_Version != '4.0' and Curly[0]=='(':       # Milos new non-json format
         if Curly[-1] != ')':     Curly  = Curly[:-1]
         Curly = ' ' + Curly[1:-1].replace('=', '":')
         Curly = Curly.replace(' ', '"')
         Curly = '{' + Curly + '}'
         #print('nachher:', Curly)
-    meal_data = json.loads(Curly)
+    if AAPS_Version != '4.0':
+        meal_data = json.loads(Curly)
     meal_data['row'] = lcount
     # use fixed settings for the time being ...
     meal_data['bwCarbs'] = False                        # bolus wizzard carbs
@@ -1441,7 +1601,12 @@ def getStateValue(st):
 
 def get_autosens_data(lcount, st) :                     # key = 86
     if not newLoop: return
-    if AAPS_Version == '3.3':     
+    global autosens_data, profile
+    global origAs_ratio, autoISF
+    if AAPS_Version == '4.0':
+        Curly = st[st.find('AutosensResult'):]
+        autosens_data = _parse_kotlin_data_class(Curly)
+    elif AAPS_Version == '3.3':
         Curly = st
     else:
         key = 'AutosensResult'
@@ -1450,10 +1615,8 @@ def get_autosens_data(lcount, st) :                     # key = 86
             Curly= st[wo+len(key):]
         else:
             Curly = st[16:]
-    global autosens_data, profile
-    global origAs_ratio, autoISF
     #print('zeile:'+str(lcount),' vorher:\n', Curly)
-    if Curly[0]=='(':       # Milos new non-json format
+    if AAPS_Version != '4.0' and Curly[0]=='(':       # Milos new non-json format
         ratio_str = hole(Curly, 0, '=', ',')
         autosens_data = {}
         autosens_data['ratio'] = eval(ratio_str[1:-1])
@@ -1466,7 +1629,7 @@ def get_autosens_data(lcount, st) :                     # key = 86
         #Curly = Curly.replace(', "ratioFromTdd', '", "ratioFromTdd')
         #Curly = '{' + Curly + '}'
         #print('nachher:\n', Curly)
-    else:
+    elif AAPS_Version != '4.0':
         autosens_data = json.loads(Curly)
     autosens_data['typeof'] = 'dummy'                   # may be anything
     autosens_data['row'] = lcount
@@ -1644,13 +1807,17 @@ def scanLogfile(fn, entries):
                         return 'STOP'
                     elif re.match(r"\[DetermineBasalAdapter[A-Za-z]+\.invoke\(\)", Block2) \
                       or re.match(r"\[OpenAPSAutoISFPlugin\.invoke\(\)", Block2) \
-                      or re.match(r"\[OpenAPSSMBPlugin.invoke\(\)", Block2):  # loop inputs or result record
+                      or re.match(r"\[OpenAPSSMBPlugin.invoke\(\)", Block2) \
+                      or re.match(r"\[OpenAPS[A-Za-z]+Plugin\$invoke\$\d+\.invokeSuspend\(\)", Block2):  # loop inputs or result record
+                        isAAPS4 = '$invoke$' in Block2 and '.invokeSuspend()' in Block2
                         key_anf = Block2.find('):')
                         key_end = Block2.find(']:')
                         dataType= eval(Block2[key_anf+2:key_end])
                         dataStr = sLine[sLine.find(']: ')+3:]
                         dataTxt = dataStr[:17]                              # make it dataTxt based rather than dataType (more robust)
-                        if dataType_offset <-99 and newLoop:                            # not yet initialized for known AAPS version
+                        if isAAPS4:
+                            AAPS_Version = '4.0'
+                        elif dataType_offset <-99 and newLoop:                            # not yet initialized for known AAPS version
                             if   dataType == 75 \
                             and newLoop :                                   # V 2.3 ?
                                 log_msg('\nSorry, cannot extract required data from logfiles before AAPS version 2.5\n')
@@ -1672,7 +1839,7 @@ def scanLogfile(fn, entries):
                             #elif dataType != 163:   print('unhandled dataType:', str(dataType), 'row', str(lcount), 'of file',fn) # any but 2.7 RESULT
                             #version_set = True                              # keep until next logfile is loaded
                             pass
-                        if Block2.find('AutoISF')>0:                         AAPS_Version = '3.3'    # during dev only?
+                        if not isAAPS4 and Block2.find('AutoISF')>0:          AAPS_Version = '3.3'    # during dev only?
                         if   dataTxt[:16] == 'RhinoException: ' :           code_error(lcount, dataStr)
                         elif dataTxt[:16] == 'Glucose status: ' :           get_glucose_status(lcount, dataStr)
                         elif dataTxt[:16] == 'IOB data:       ' and AAPS_Version!='3.3':     get_iob_data(lcount, dataStr, log, zeile[:8])
@@ -1681,9 +1848,15 @@ def scanLogfile(fn, entries):
                         elif dataTxt[:16] == 'Meal data:      ' and AAPS_Version!='3.3':     get_meal_data(lcount, dataStr)
                         elif dataTxt[:16] == 'Autosens data:  ' and AAPS_Version!='3.3':     get_autosens_data(lcount, dataStr)
                         elif dataTxt      == 'AutoIsfMode:     ' :          get_AutoIsfMode(lcount, dataStr)
+                        elif dataTxt.startswith('DynIsfMode:') :             get_AutoIsfMode(lcount, dataStr)
                         elif dataTxt      == 'flatBGsDetected: ' :          get_flatBGsDetected(lcount, dataStr)
                         elif dataTxt      == 'MicroBolusAllowed' :          get_MicroBolusAllowed(lcount, dataStr)
-                        #elif dataTxt     == 'Result: RT(algori' :          cont = TreatLooop33(dataStr, log, lcount, fn)
+                        elif isAAPS4 and dataStr.startswith('Result: RT('):
+                                                                            result = _parse_aaps4_result(dataStr[len('Result: '):])
+                                                                            serialized = json.dumps(result)
+                                                                            checkCarbsNeeded(serialized, lcount)
+                                                                            cont = TreatLoop(serialized, log, lcount, fn)
+                                                                            if cont=='STOP' or cont=='SYNTAX':     return cont
                         elif dataTxt[:16] == 'AutoISF extras: ' :           get_autoISF_extras(lcount, hole(sLine, 1+sOffset+len(Block2), '{', '}'))
                         elif dataTxt      == 'Result: {"temp":"' :
                                                                             checkCarbsNeeded(dataStr[8:], lcount)   # result record in AAPS2.6.1

@@ -1,0 +1,1876 @@
+AAPS scan from Demo_Sports_Adaptations for SMB comparison created on Fri, 11 Dec 2026 14:32:27 +0100
+FILE=/home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+
+========== loop in row 297 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:00:30.772Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 1 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 15.6 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 15.6 mg/dL per 5m; UAM Duration: 3 hours
+minPredBG: 124 minIOBPredBG: 72 minZTGuardBG: 15
+minUAMPredBG: 233
+avgPredBG: 165 COB: 0 / 0
+BG projected to remain above 101 for 105 minutes
+naive_eventualBG: -10 bgUndershoot: 80 zeroTempDuration: 240 zeroTempEffect: 116 carbsReq: -2
+---------- Reason --------------------------
+COB: 0, Dev: 93, BGI: -8, ISF: 32, CR: 2.0, Target: 101, minPredBG 124, minGuardBG 194, IOBpredBG 72, UAMpredBG 259; temp 0.00 < 2.27U/hr. 
+
+========== loop in row 481 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:01:36.714Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 0 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 15.8 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 15.8 mg/dL per 5m; UAM Duration: 3 hours
+minPredBG: 128 minIOBPredBG: 77 minZTGuardBG: 19
+minUAMPredBG: 236
+avgPredBG: 171 COB: 0 / 0
+BG projected to remain above 101 for 110 minutes
+naive_eventualBG: -6 bgUndershoot: 76 zeroTempDuration: 240 zeroTempEffect: 116 carbsReq: -2
+---------- Reason --------------------------
+COB: 0, Dev: 95, BGI: -8, ISF: 32, CR: 2.0, Target: 101, minPredBG 128, minGuardBG 196, IOBpredBG 77, UAMpredBG 266; temp 0.00 < 2.54U/hr. 
+
+========== loop in row 1489 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:02:33.354Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 27 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 16.9 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 16.9 mg/dL per 5m; UAM Duration: 3 hours
+minPredBG: 124 minIOBPredBG: 65 minZTGuardBG: 4
+minUAMPredBG: 243
+avgPredBG: 167 COB: 0 / 0
+BG projected to remain above 101 for 105 minutes
+BG projected to remain above 70 for 145 minutes
+naive_eventualBG: -24 bgUndershoot: 94 zeroTempDuration: 145 zeroTempEffect: 70 carbsReq: 1
+---------- Reason --------------------------
+COB: 0, Dev: 102, BGI: -8, ISF: 32, CR: 2.0, Target: 101, minPredBG 124, minGuardBG 200, IOBpredBG 65, UAMpredBG 268; temp 0.00 < 2.27U/hr. 
+
+========== loop in row 1952 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:03:31.564Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 26 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 17 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 17 mg/dL per 5m; UAM Duration: 3 hours
+minPredBG: 126 minIOBPredBG: 69 minZTGuardBG: 6
+minUAMPredBG: 245
+avgPredBG: 171 COB: 0 / 0
+BG projected to remain above 101 for 105 minutes
+BG projected to remain above 70 for 160 minutes
+naive_eventualBG: -21 bgUndershoot: 91 zeroTempDuration: 160 zeroTempEffect: 77 carbsReq: 1
+---------- Reason --------------------------
+COB: 0, Dev: 102, BGI: -8, ISF: 32, CR: 2.0, Target: 101, minPredBG 126, minGuardBG 201, IOBpredBG 69, UAMpredBG 273; temp 0.00 < 2.42U/hr. 
+
+========== loop in row 2275 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:04:32.180Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 25 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 16 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 16 mg/dL per 5m; UAM Duration: 3 hours
+minPredBG: 121 minIOBPredBG: 65 minZTGuardBG: 7
+minUAMPredBG: 235
+avgPredBG: 161 COB: 0 / 0
+BG projected to remain above 101 for 105 minutes
+BG projected to remain above 70 for 145 minutes
+naive_eventualBG: -19 bgUndershoot: 89 zeroTempDuration: 145 zeroTempEffect: 70 carbsReq: 1
+---------- Reason --------------------------
+COB: 0, Dev: 96, BGI: -8, ISF: 32, CR: 2.0, Target: 101, minPredBG 121, minGuardBG 200, IOBpredBG 65, UAMpredBG 257; temp 0.00 < 2.10U/hr. 
+
+========== loop in row 2618 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:05:33.116Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 24 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 11.2 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 11.2 mg/dL per 5m; UAM Duration: 2.5 hours
+minPredBG: 71 minIOBPredBG: 39 minZTGuardBG: 6
+minUAMPredBG: 136
+avgPredBG: 87 COB: 0 / 0
+BG projected to remain above 101 for 85 minutes
+BG projected to remain above 70 for 105 minutes
+naive_eventualBG: -19 bgUndershoot: 89 zeroTempDuration: 105 zeroTempEffect: 51 carbsReq: 2
+---------- Reason --------------------------
+COB: 0, Dev: 67, BGI: -8, ISF: 32, CR: 2.0, Target: 101, minPredBG 71, minGuardBG 136, IOBpredBG 39, UAMpredBG 136; 136-71 in range: no temp required; setting current basal of 0.855 as temp. 
+
+========== loop in row 2825 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:06:30.938Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 23 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 8.3 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 8.3 mg/dL per 5m; UAM Duration: 1.9 hours
+minPredBG: 39 minIOBPredBG: 39 minZTGuardBG: 7
+minUAMPredBG: 67
+avgPredBG: 45 COB: 0 / 0
+BG projected to remain above 101 for 75 minutes
+BG projected to remain above 70 for 95 minutes
+naive_eventualBG: -18 bgUndershoot: 88 zeroTempDuration: 95 zeroTempEffect: 46 carbsReq: 3
+---------- Reason --------------------------
+COB: 0, Dev: 50, BGI: -8, ISF: 32, CR: 2.0, Target: 101, minPredBG 39, minGuardBG 67, IOBpredBG 39, UAMpredBG 67; minGuardBG 67<70
+
+========== loop in row 3020 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:07:32.229Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 22 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 6.4 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 6.4 mg/dL per 5m; UAM Duration: 1.5 hours
+minPredBG: 25 minIOBPredBG: 39 minZTGuardBG: 9
+minUAMPredBG: 39
+avgPredBG: 25 COB: 0 / 0
+BG projected to remain above 101 for 65 minutes
+BG projected to remain above 70 for 85 minutes
+naive_eventualBG: -15 bgUndershoot: 85 zeroTempDuration: 85 zeroTempEffect: 41 carbsReq: 3
+---------- Reason --------------------------
+COB: 0, Dev: 38, BGI: -8, ISF: 32, CR: 2.0, Target: 101, minPredBG 25, minGuardBG 34, IOBpredBG 39, UAMpredBG 39; minGuardBG 34<70
+
+========== loop in row 3207 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:08:32.277Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 21 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 6.5 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 6.5 mg/dL per 5m; UAM Duration: 1.6 hours
+minPredBG: 31 minIOBPredBG: 39 minZTGuardBG: 12
+minUAMPredBG: 42
+avgPredBG: 31 COB: 0 / 0
+BG projected to remain above 101 for 70 minutes
+BG projected to remain above 70 for 90 minutes
+naive_eventualBG: -12 bgUndershoot: 82 zeroTempDuration: 90 zeroTempEffect: 43 carbsReq: 2
+---------- Reason --------------------------
+COB: 0, Dev: 39, BGI: -8, ISF: 32, CR: 2.0, Target: 101, minPredBG 31, minGuardBG 42, IOBpredBG 39, UAMpredBG 42; minGuardBG 42<70
+
+========== loop in row 3392 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:09:33.042Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 20 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 8.6 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 8.6 mg/dL per 5m; UAM Duration: 2.2 hours
+minPredBG: 54 minIOBPredBG: 39 minZTGuardBG: 16
+minUAMPredBG: 93
+avgPredBG: 64 COB: 0 / 0
+BG projected to remain above 101 for 75 minutes
+BG projected to remain above 70 for 100 minutes
+naive_eventualBG: -8 bgUndershoot: 78 zeroTempDuration: 100 zeroTempEffect: 48 carbsReq: 2
+---------- Reason --------------------------
+COB: 0, Dev: 52, BGI: -9, ISF: 32, CR: 2.0, Target: 101, minPredBG 54, minGuardBG 93, IOBpredBG 39, UAMpredBG 93; Eventual BG 93 < 101, 4790m@0.0 is a lot less than needed. 
+
+========== loop in row 3592 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:10:32.764Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 19 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 12.7 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 12.7 mg/dL per 5m; UAM Duration: 3 hours
+minPredBG: 108 minIOBPredBG: 61 minZTGuardBG: 18
+minUAMPredBG: 199
+avgPredBG: 137 COB: 0 / 0
+BG projected to remain above 101 for 95 minutes
+BG projected to remain above 70 for 125 minutes
+naive_eventualBG: -5 bgUndershoot: 75 zeroTempDuration: 125 zeroTempEffect: 60 carbsReq: 1
+---------- Reason --------------------------
+COB: 0, Dev: 76, BGI: -9, ISF: 32, CR: 2.0, Target: 101, minPredBG 108, minGuardBG 197, IOBpredBG 61, UAMpredBG 213; temp 0.00 < 1.29U/hr. 
+
+========== loop in row 4224 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:11:32.800Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 18 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 13.9 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 13.9 mg/dL per 5m; UAM Duration: 3 hours
+minPredBG: 102 minIOBPredBG: 48 minZTGuardBG: 2
+minUAMPredBG: 203
+avgPredBG: 131 COB: 0 / 0
+BG projected to remain above 101 for 90 minutes
+BG projected to remain above 70 for 115 minutes
+naive_eventualBG: -24 bgUndershoot: 94 zeroTempDuration: 115 zeroTempEffect: 56 carbsReq: 2
+---------- Reason --------------------------
+COB: 0, Dev: 84, BGI: -9, ISF: 32, CR: 2.0, Target: 101, minPredBG 102, minGuardBG 199, IOBpredBG 48, UAMpredBG 215; temp 0.00 < 0.92U/hr. 
+
+========== loop in row 4413 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:12:32.956Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 17 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 12.3 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 12.3 mg/dL per 5m; UAM Duration: 3 hours
+minPredBG: 91 minIOBPredBG: 40 minZTGuardBG: 3
+minUAMPredBG: 179
+avgPredBG: 114 COB: 0 / 0
+BG projected to remain above 101 for 85 minutes
+BG projected to remain above 70 for 105 minutes
+naive_eventualBG: -23 bgUndershoot: 93 zeroTempDuration: 105 zeroTempEffect: 51 carbsReq: 3
+---------- Reason --------------------------
+COB: 0, Dev: 74, BGI: -9, ISF: 32, CR: 2.0, Target: 101, minPredBG 91, minGuardBG 179, IOBpredBG 40, UAMpredBG 188; 188-91 in range: no temp required; setting current basal of 0.855 as temp. 
+
+========== loop in row 4608 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:13:36.265Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 16 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 9.1 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 9.1 mg/dL per 5m; UAM Duration: 2.2 hours
+minPredBG: 43 minIOBPredBG: 39 minZTGuardBG: 1
+minUAMPredBG: 85
+avgPredBG: 53 COB: 0 / 0
+BG projected to remain above 101 for 70 minutes
+BG projected to remain above 70 for 90 minutes
+naive_eventualBG: -23 bgUndershoot: 93 zeroTempDuration: 90 zeroTempEffect: 43 carbsReq: 3
+---------- Reason --------------------------
+COB: 0, Dev: 54, BGI: -9, ISF: 32, CR: 2.0, Target: 101, minPredBG 43, minGuardBG 85, IOBpredBG 39, UAMpredBG 85; Eventual BG 85 < 101, 4786m@0.0 is a lot less than needed. 
+
+========== loop in row 4792 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:14:34.780Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 15 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 4.2 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 4.2 mg/dL per 5m; UAM Duration: 1 hours
+minPredBG: 0 minIOBPredBG: 39 minZTGuardBG: 0
+minUAMPredBG: 39
+avgPredBG: 0 COB: 0 / 0
+BG projected to remain above 101 for 55 minutes
+BG projected to remain above 70 for 75 minutes
+naive_eventualBG: -24 bgUndershoot: 94 zeroTempDuration: 75 zeroTempEffect: 36 carbsReq: 4
+---------- Reason --------------------------
+COB: 0, Dev: 25, BGI: -9, ISF: 32, CR: 2.0, Target: 101, minPredBG 0, minGuardBG -7, IOBpredBG 39, UAMpredBG 39; minGuardBG -7<70
+
+========== loop in row 5014 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:15:35.944Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 14 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 1.3 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 1.3 mg/dL per 5m; UAM Duration: 0.3 hours
+minPredBG: 0 minIOBPredBG: 39 minZTGuardBG: 0
+minUAMPredBG: 39
+avgPredBG: 0 COB: 0 / 0
+BG projected to remain above 101 for 45 minutes
+BG projected to remain above 70 for 65 minutes
+naive_eventualBG: -24 bgUndershoot: 97 zeroTempDuration: 65 zeroTempEffect: 31 carbsReq: 4
+---------- Reason --------------------------
+COB: 0, Dev: 8, BGI: -9, ISF: 32, CR: 2.0, Target: 101, minPredBG 0, minGuardBG -27, IOBpredBG 39, UAMpredBG 39; minGuardBG -27<70
+
+========== loop in row 5199 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:16:35.364Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 13 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 0.3 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 0.3 mg/dL per 5m; UAM Duration: 0 hours
+minPredBG: 2 minIOBPredBG: 39 minZTGuardBG: 2
+minUAMPredBG: 39
+avgPredBG: 2 COB: 0 / 0
+BG projected to remain above 101 for 45 minutes
+BG projected to remain above 70 for 60 minutes
+naive_eventualBG: -21 bgUndershoot: 96 zeroTempDuration: 60 zeroTempEffect: 29 carbsReq: 4
+---------- Reason --------------------------
+COB: 0, Dev: 2, BGI: -9, ISF: 32, CR: 2.0, Target: 101, minPredBG 2, minGuardBG -26, IOBpredBG 39, UAMpredBG 39; minGuardBG -26<70
+
+========== loop in row 5386 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:17:35.039Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 12 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 0.4 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 0.4 mg/dL per 5m; UAM Duration: 0.2 hours
+minPredBG: 3 minIOBPredBG: 39 minZTGuardBG: 3
+minUAMPredBG: 39
+avgPredBG: 3 COB: 0 / 0
+BG projected to remain above 101 for 45 minutes
+BG projected to remain above 70 for 60 minutes
+naive_eventualBG: -20 bgUndershoot: 95 zeroTempDuration: 60 zeroTempEffect: 29 carbsReq: 4
+---------- Reason --------------------------
+COB: 0, Dev: 3, BGI: -9, ISF: 32, CR: 2.0, Target: 101, minPredBG 3, minGuardBG -25, IOBpredBG 39, UAMpredBG 39; minGuardBG -25<70
+
+========== loop in row 5573 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:18:36.379Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 11 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 1.6 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 1.6 mg/dL per 5m; UAM Duration: 0.8 hours
+minPredBG: 2 minIOBPredBG: 39 minZTGuardBG: 2
+minUAMPredBG: 39
+avgPredBG: 2 COB: 0 / 0
+BG projected to remain above 101 for 45 minutes
+BG projected to remain above 70 for 65 minutes
+naive_eventualBG: -20 bgUndershoot: 90 zeroTempDuration: 65 zeroTempEffect: 31 carbsReq: 4
+---------- Reason --------------------------
+COB: 0, Dev: 9, BGI: -10, ISF: 32, CR: 2.0, Target: 101, minPredBG 2, minGuardBG -18, IOBpredBG 39, UAMpredBG 39; minGuardBG -18<70
+
+========== loop in row 5760 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:19:35.943Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 10 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 0.6 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 0.6 mg/dL per 5m; UAM Duration: 0.2 hours
+minPredBG: 0 minIOBPredBG: 39 minZTGuardBG: 0
+minUAMPredBG: 39
+avgPredBG: 0 COB: 0 / 0
+BG projected to remain above 101 for 40 minutes
+BG projected to remain above 70 for 60 minutes
+naive_eventualBG: -21 bgUndershoot: 96 zeroTempDuration: 60 zeroTempEffect: 29 carbsReq: 4
+---------- Reason --------------------------
+COB: 0, Dev: 4, BGI: -10, ISF: 32, CR: 2.0, Target: 101, minPredBG 0, minGuardBG -26, IOBpredBG 39, UAMpredBG 39; minGuardBG -26<70
+
+========== loop in row 5956 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:20:35.393Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 9 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: -1.3 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: -1.3 mg/dL per 5m; UAM Duration: 0 hours
+minPredBG: -2 minIOBPredBG: 39 minZTGuardBG: -2
+minUAMPredBG: 39
+avgPredBG: -2 COB: 0 / 0
+BG projected to remain above 101 for 35 minutes
+BG projected to remain above 70 for 50 minutes
+naive_eventualBG: -23 bgUndershoot: 105 zeroTempDuration: 50 zeroTempEffect: 24 carbsReq: 5
+---------- Reason --------------------------
+COB: 0, Dev: 7, BGI: -10, ISF: 32, CR: 2.0, Target: 101, minPredBG -2, minGuardBG -35, IOBpredBG 39; minGuardBG -35<70
+
+========== loop in row 6140 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:21:38.175Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 8 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: -2.2 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: -2.2 mg/dL per 5m; UAM Duration: 0 hours
+minPredBG: -1 minIOBPredBG: 39 minZTGuardBG: -1
+minUAMPredBG: 39
+avgPredBG: -1 COB: 0 / 0
+BG projected to remain above 101 for 35 minutes
+BG projected to remain above 70 for 45 minutes
+naive_eventualBG: -21 bgUndershoot: 109 zeroTempDuration: 45 zeroTempEffect: 22 carbsReq: 5
+---------- Reason --------------------------
+COB: 0, Dev: 4, BGI: -10, ISF: 32, CR: 2.0, Target: 101, minPredBG -1, minGuardBG -39, IOBpredBG 39; minGuardBG -39<70
+
+========== loop in row 6328 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:22:39.064Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 7 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 0.8 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 0.8 mg/dL per 5m; UAM Duration: 0 hours
+minPredBG: 3 minIOBPredBG: 39 minZTGuardBG: 3
+minUAMPredBG: 39
+avgPredBG: 3 COB: 0 / 0
+BG projected to remain above 101 for 40 minutes
+BG projected to remain above 70 for 55 minutes
+naive_eventualBG: -17 bgUndershoot: 92 zeroTempDuration: 55 zeroTempEffect: 27 carbsReq: 4
+---------- Reason --------------------------
+COB: 0, Dev: 5, BGI: -10, ISF: 32, CR: 2.0, Target: 101, minPredBG 3, minGuardBG -22, IOBpredBG 39, UAMpredBG 39; minGuardBG -22<70
+
+========== loop in row 6516 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:23:42.666Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 6 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 5.2 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 5.2 mg/dL per 5m; UAM Duration: 0.5 hours
+minPredBG: 8 minIOBPredBG: 39 minZTGuardBG: 8
+minUAMPredBG: 39
+avgPredBG: 8 COB: 0 / 0
+BG projected to remain above 101 for 55 minutes
+BG projected to remain above 70 for 75 minutes
+naive_eventualBG: -11 bgUndershoot: 81 zeroTempDuration: 75 zeroTempEffect: 36 carbsReq: 3
+---------- Reason --------------------------
+COB: 0, Dev: 32, BGI: -10, ISF: 32, CR: 2.0, Target: 101, minPredBG 8, minGuardBG -6, IOBpredBG 39, UAMpredBG 39; minGuardBG -6<70
+
+========== loop in row 6712 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:24:37.519Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 5 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 10.6 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 10.6 mg/dL per 5m; UAM Duration: 0.8 hours
+minPredBG: 43 minIOBPredBG: 50 minZTGuardBG: 16
+minUAMPredBG: 39
+avgPredBG: 43 COB: 0 / 0
+BG projected to remain above 101 for 75 minutes
+BG projected to remain above 70 for 100 minutes
+naive_eventualBG: -3 bgUndershoot: 73 zeroTempDuration: 100 zeroTempEffect: 48 carbsReq: 2
+---------- Reason --------------------------
+COB: 0, Dev: 64, BGI: -10, ISF: 32, CR: 2.0, Target: 101, minPredBG 43, minGuardBG 37, IOBpredBG 50, UAMpredBG 39; minGuardBG 37<70
+
+========== loop in row 6909 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:25:39.853Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 4 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 17.1 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 17.1 mg/dL per 5m; UAM Duration: 1.3 hours
+minPredBG: 96 minIOBPredBG: 96 minZTGuardBG: 26
+minUAMPredBG: 124
+avgPredBG: 110 COB: 0 / 0
+BG projected to remain above 101 for 125 minutes
+naive_eventualBG: 8 bgUndershoot: 62 zeroTempDuration: 240 zeroTempEffect: 116 carbsReq: -3
+---------- Reason --------------------------
+COB: 0, Dev: 103, BGI: -10, ISF: 32, CR: 2.0, Target: 101, minPredBG 96, minGuardBG 124, IOBpredBG 96, UAMpredBG 124; 124-96 in range: no temp required; setting current basal of 0.855 as temp. 
+
+========== loop in row 7933 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:26:43.579Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.35 lastTempAge: 0 m tempModulus: 29 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 20.5 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 20.5 mg/dL per 5m; UAM Duration: 1.6 hours
+minPredBG: 100 minIOBPredBG: 100 minZTGuardBG: 15
+minUAMPredBG: 168
+avgPredBG: 134 COB: 0 / 0
+BG projected to remain above 101 for 160 minutes
+naive_eventualBG: -7 bgUndershoot: 77 zeroTempDuration: 240 zeroTempEffect: 116 carbsReq: -2
+---------- Reason --------------------------
+COB: 0, Dev: 123, BGI: -10, ISF: 32, CR: 2.0, Target: 101, minPredBG 100, minGuardBG 168, IOBpredBG 100, UAMpredBG 168; 168-100 in range: no temp required; setting current basal of 0.855 as temp. 
+
+========== loop in row 8601 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:27:48.250Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 3.55 lastTempAge: 0 m tempModulus: 29 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 21.4 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 21.4 mg/dL per 5m; UAM Duration: 1.8 hours
+minPredBG: 108 minIOBPredBG: 107 minZTGuardBG: 18
+minUAMPredBG: 199
+avgPredBG: 153 COB: 0 / 0
+BG projected to remain above 101 for 240 minutes
+naive_eventualBG: -5 bgUndershoot: 75 zeroTempDuration: 240 zeroTempEffect: 116 carbsReq: -3
+---------- Reason --------------------------
+COB: 0, Dev: 128, BGI: -10, ISF: 32, CR: 2.0, Target: 101, minPredBG 108, minGuardBG 199, IOBpredBG 107, UAMpredBG 199; 29m@3.55 > 2 * insulinReq. Setting temp basal of 1.29U/hr. 
+
+========== loop in row 8902 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:28:45.925Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 3.55 lastTempAge: 0 m tempModulus: 28 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 19.9 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 19.9 mg/dL per 5m; UAM Duration: 1.8 hours
+minPredBG: 100 minIOBPredBG: 98 minZTGuardBG: 16
+minUAMPredBG: 185
+avgPredBG: 141 COB: 0 / 0
+BG projected to remain above 101 for 145 minutes
+naive_eventualBG: -6 bgUndershoot: 76 zeroTempDuration: 240 zeroTempEffect: 116 carbsReq: -2
+---------- Reason --------------------------
+COB: 0, Dev: 119, BGI: -10, ISF: 32, CR: 2.0, Target: 101, minPredBG 100, minGuardBG 185, IOBpredBG 98, UAMpredBG 185; 185-100 in range: no temp required; setting current basal of 0.855 as temp. 
+
+========== loop in row 9578 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:29:47.265Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.5 lastTempAge: 0 m tempModulus: 29 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 16.5 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 16.5 mg/dL per 5m; UAM Duration: 1.8 hours
+minPredBG: 79 minIOBPredBG: 77 minZTGuardBG: 14
+minUAMPredBG: 144
+avgPredBG: 111 COB: 0 / 0
+BG projected to remain above 101 for 105 minutes
+naive_eventualBG: -8 bgUndershoot: 78 zeroTempDuration: 240 zeroTempEffect: 116 carbsReq: -2
+---------- Reason --------------------------
+COB: 0, Dev: 99, BGI: -10, ISF: 32, CR: 2.0, Target: 101, minPredBG 79, minGuardBG 144, IOBpredBG 77, UAMpredBG 144; 144-79 in range: no temp required; setting current basal of 0.855 as temp. 
+
+========== loop in row 10331 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:30:43.965Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 29 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 9.4 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 9.4 mg/dL per 5m; UAM Duration: 1.3 hours
+minPredBG: 28 minIOBPredBG: 39 minZTGuardBG: -2
+minUAMPredBG: 39
+avgPredBG: 28 COB: 0 / 0
+BG projected to remain above 101 for 70 minutes
+BG projected to remain above 70 for 85 minutes
+naive_eventualBG: -27 bgUndershoot: 97 zeroTempDuration: 85 zeroTempEffect: 41 carbsReq: 3
+---------- Reason --------------------------
+COB: 0, Dev: 57, BGI: -10, ISF: 32, CR: 2.0, Target: 101, minPredBG 28, minGuardBG 37, IOBpredBG 39, UAMpredBG 39; minGuardBG 37<70
+
+========== loop in row 10893 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:31:44.486Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 29 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 3.6 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 3.6 mg/dL per 5m; UAM Duration: 0.7 hours
+minPredBG: -1 minIOBPredBG: 39 minZTGuardBG: -1
+minUAMPredBG: 39
+avgPredBG: -1 COB: 0 / 0
+BG projected to remain above 101 for 50 minutes
+BG projected to remain above 70 for 65 minutes
+naive_eventualBG: -25 bgUndershoot: 95 zeroTempDuration: 65 zeroTempEffect: 31 carbsReq: 4
+---------- Reason --------------------------
+COB: 0, Dev: 21, BGI: -11, ISF: 32, CR: 2.0, Target: 101, minPredBG -1, minGuardBG -19, IOBpredBG 39, UAMpredBG 39; minGuardBG -19<70
+
+========== loop in row 11483 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:32:42.488Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 29 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 0.6 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 0.6 mg/dL per 5m; UAM Duration: 0.2 hours
+minPredBG: 0 minIOBPredBG: 39 minZTGuardBG: 0
+minUAMPredBG: 39
+avgPredBG: 0 COB: 0 / 0
+BG projected to remain above 101 for 45 minutes
+BG projected to remain above 70 for 60 minutes
+naive_eventualBG: -24 bgUndershoot: 99 zeroTempDuration: 60 zeroTempEffect: 29 carbsReq: 4
+---------- Reason --------------------------
+COB: 0, Dev: 4, BGI: -11, ISF: 32, CR: 2.0, Target: 101, minPredBG 0, minGuardBG -29, IOBpredBG 39, UAMpredBG 39; minGuardBG -29<70 119m left and 0.0 ~ req 0U/hr: no temp required
+
+========== loop in row 11687 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:33:44.810Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 28 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 0.7 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 0.7 mg/dL per 5m; UAM Duration: 0.2 hours
+minPredBG: 0 minIOBPredBG: 39 minZTGuardBG: 0
+minUAMPredBG: 39
+avgPredBG: 0 COB: 0 / 0
+BG projected to remain above 101 for 45 minutes
+BG projected to remain above 70 for 60 minutes
+naive_eventualBG: -23 bgUndershoot: 98 zeroTempDuration: 60 zeroTempEffect: 29 carbsReq: 4
+---------- Reason --------------------------
+COB: 0, Dev: 4, BGI: -11, ISF: 32, CR: 2.0, Target: 101, minPredBG 0, minGuardBG -28, IOBpredBG 39, UAMpredBG 39; minGuardBG -28<70 118m left and 0.0 ~ req 0U/hr: no temp required
+
+========== loop in row 11903 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:34:44.186Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 27 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 0.8 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 0.8 mg/dL per 5m; UAM Duration: 0.2 hours
+minPredBG: -2 minIOBPredBG: 39 minZTGuardBG: -2
+minUAMPredBG: 39
+avgPredBG: -2 COB: 0 / 0
+BG projected to remain above 101 for 40 minutes
+BG projected to remain above 70 for 55 minutes
+naive_eventualBG: -24 bgUndershoot: 100 zeroTempDuration: 55 zeroTempEffect: 27 carbsReq: 5
+---------- Reason --------------------------
+COB: 0, Dev: 5, BGI: -11, ISF: 32, CR: 2.0, Target: 101, minPredBG -2, minGuardBG -30, IOBpredBG 39, UAMpredBG 39; minGuardBG -30<70 117m left and 0.0 ~ req 0U/hr: no temp required
+
+========== loop in row 12109 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:35:44.180Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 26 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: -2.2 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: -2.2 mg/dL per 5m; UAM Duration: 0 hours
+minPredBG: -5 minIOBPredBG: 39 minZTGuardBG: -5
+minUAMPredBG: 39
+avgPredBG: -5 COB: 0 / 0
+BG projected to remain above 101 for 35 minutes
+BG projected to remain above 70 for 45 minutes
+naive_eventualBG: -27 bgUndershoot: 115 zeroTempDuration: 45 zeroTempEffect: 22 carbsReq: 6
+---------- Reason --------------------------
+COB: 0, Dev: 28, BGI: -11, ISF: 32, CR: 2.0, Target: 101, minPredBG -5, minGuardBG -45, IOBpredBG 39; minGuardBG -45<70 116m left and 0.0 ~ req 0U/hr: no temp required
+
+========== loop in row 12288 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:36:44.653Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 25 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: -4.1 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: -4.1 mg/dL per 5m; UAM Duration: 0 hours
+minPredBG: -6 minIOBPredBG: 39 minZTGuardBG: -6
+minUAMPredBG: 39
+avgPredBG: -6 COB: 0 / 0
+BG projected to remain above 101 for 30 minutes
+BG projected to remain above 70 for 40 minutes
+naive_eventualBG: -27 bgUndershoot: 125 zeroTempDuration: 40 zeroTempEffect: 19 carbsReq: 7
+---------- Reason --------------------------
+COB: 0, Dev: 15, BGI: -11, ISF: 32, CR: 2.0, Target: 101, minPredBG -6, minGuardBG -55, IOBpredBG 39; minGuardBG -55<70 115m left and 0.0 ~ req 0U/hr: no temp required
+
+========== loop in row 12474 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:37:44.575Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 24 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: -6 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: -6 mg/dL per 5m; UAM Duration: 0 hours
+minPredBG: -7 minIOBPredBG: 39 minZTGuardBG: -7
+minUAMPredBG: 39
+avgPredBG: -7 COB: 0 / 0
+BG projected to remain above 101 for 25 minutes
+BG projected to remain above 70 for 35 minutes
+naive_eventualBG: -27 bgUndershoot: 136 zeroTempDuration: 35 zeroTempEffect: 17 carbsReq: 7
+---------- Reason --------------------------
+COB: 0, Dev: 3, BGI: -11, ISF: 32, CR: 2.0, Target: 101, minPredBG -7, minGuardBG -66, IOBpredBG 39; minGuardBG -66<70 114m left and 0.0 ~ req 0U/hr: no temp required
+
+========== loop in row 12655 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:38:45.624Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 23 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: -4 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: -4 mg/dL per 5m; UAM Duration: 0 hours
+minPredBG: -4 minIOBPredBG: 39 minZTGuardBG: -4
+minUAMPredBG: 39
+avgPredBG: -4 COB: 0 / 0
+BG projected to remain above 101 for 30 minutes
+BG projected to remain above 70 for 40 minutes
+naive_eventualBG: -25 bgUndershoot: 123 zeroTempDuration: 40 zeroTempEffect: 19 carbsReq: 6
+---------- Reason --------------------------
+COB: 0, Dev: 7, BGI: -11, ISF: 32, CR: 2.0, Target: 101, minPredBG -4, minGuardBG -53, IOBpredBG 39; minGuardBG -53<70 113m left and 0.0 ~ req 0U/hr: no temp required
+
+========== loop in row 12838 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:39:44.605Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 22 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 3.1 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 3.1 mg/dL per 5m; UAM Duration: 0.8 hours
+minPredBG: 1 minIOBPredBG: 39 minZTGuardBG: 1
+minUAMPredBG: 39
+avgPredBG: 1 COB: 0 / 0
+BG projected to remain above 101 for 45 minutes
+BG projected to remain above 70 for 60 minutes
+naive_eventualBG: -19 bgUndershoot: 89 zeroTempDuration: 60 zeroTempEffect: 29 carbsReq: 4
+---------- Reason --------------------------
+COB: 0, Dev: 18, BGI: -11, ISF: 32, CR: 2.0, Target: 101, minPredBG 1, minGuardBG -11, IOBpredBG 39, UAMpredBG 39; minGuardBG -11<70 112m left and 0.0 ~ req 0U/hr: no temp required
+
+========== loop in row 13026 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:40:46.454Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 21 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 8 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 8 mg/dL per 5m; UAM Duration: 2.1 hours
+minPredBG: 41 minIOBPredBG: 39 minZTGuardBG: 7
+minUAMPredBG: 75
+avgPredBG: 50 COB: 0 / 0
+BG projected to remain above 101 for 60 minutes
+BG projected to remain above 70 for 80 minutes
+naive_eventualBG: -12 bgUndershoot: 82 zeroTempDuration: 80 zeroTempEffect: 39 carbsReq: 3
+---------- Reason --------------------------
+COB: 0, Dev: 48, BGI: -11, ISF: 32, CR: 2.0, Target: 101, minPredBG 41, minGuardBG 75, IOBpredBG 39, UAMpredBG 75; Eventual BG 75 < 101, setting 60m zero temp.  111m left and 0.0 ~ req 0U/hr: no temp required
+
+========== loop in row 13204 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:41:47.144Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 20 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 11.7 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 11.7 mg/dL per 5m; UAM Duration: 2 hours
+minPredBG: 68 minIOBPredBG: 54 minZTGuardBG: 14
+minUAMPredBG: 121
+avgPredBG: 87 COB: 0 / 0
+BG projected to remain above 101 for 75 minutes
+BG projected to remain above 70 for 105 minutes
+naive_eventualBG: -4 bgUndershoot: 74 zeroTempDuration: 105 zeroTempEffect: 51 carbsReq: 1
+---------- Reason --------------------------
+COB: 0, Dev: 70, BGI: -11, ISF: 32, CR: 2.0, Target: 101, minPredBG 68, minGuardBG 121, IOBpredBG 54, UAMpredBG 121; 121-68 in range: no temp required; setting current basal of 0.855 as temp. 
+
+========== loop in row 13398 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:42:46.858Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 19 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 13.9 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 13.9 mg/dL per 5m; UAM Duration: 1.7 hours
+minPredBG: 71 minIOBPredBG: 71 minZTGuardBG: 18
+minUAMPredBG: 123
+avgPredBG: 97 COB: 0 / 0
+BG projected to remain above 101 for 90 minutes
+naive_eventualBG: 0 bgUndershoot: 70 zeroTempDuration: 240 zeroTempEffect: 116 carbsReq: -3
+---------- Reason --------------------------
+COB: 0, Dev: 83, BGI: -11, ISF: 32, CR: 2.0, Target: 101, minPredBG 71, minGuardBG 123, IOBpredBG 71, UAMpredBG 123; 123-71 in range: no temp required; setting current basal of 0.855 as temp. 
+
+========== loop in row 14252 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:43:51.441Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 3.55 lastTempAge: 0 m tempModulus: 29 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 15.1 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 15.1 mg/dL per 5m; UAM Duration: 1.7 hours
+minPredBG: 57 minIOBPredBG: 57 minZTGuardBG: 3
+minUAMPredBG: 110
+avgPredBG: 84 COB: 0 / 0
+BG projected to remain above 101 for 85 minutes
+BG projected to remain above 70 for 120 minutes
+naive_eventualBG: -20 bgUndershoot: 90 zeroTempDuration: 120 zeroTempEffect: 58 carbsReq: 2
+---------- Reason --------------------------
+COB: 0, Dev: 91, BGI: -11, ISF: 32, CR: 2.0, Target: 101, minPredBG 57, minGuardBG 110, IOBpredBG 57, UAMpredBG 110; 110-57 in range: no temp required; setting current basal of 0.855 as temp. 
+
+========== loop in row 14866 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:44:49.883Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 29 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 14.7 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 14.7 mg/dL per 5m; UAM Duration: 1.4 hours
+minPredBG: 56 minIOBPredBG: 56 minZTGuardBG: 4
+minUAMPredBG: 88
+avgPredBG: 72 COB: 0 / 0
+BG projected to remain above 101 for 85 minutes
+BG projected to remain above 70 for 115 minutes
+naive_eventualBG: -19 bgUndershoot: 89 zeroTempDuration: 115 zeroTempEffect: 56 carbsReq: 2
+---------- Reason --------------------------
+COB: 0, Dev: 88, BGI: -11, ISF: 32, CR: 2.0, Target: 101, minPredBG 56, minGuardBG 88, IOBpredBG 56, UAMpredBG 88; Eventual BG 88 < 101, setting 60m zero temp.  59m left and 0.0 ~ req 0U/hr: no temp required
+
+========== loop in row 15105 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:45:52.173Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 28 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 13.2 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 13.2 mg/dL per 5m; UAM Duration: 1.2 hours
+minPredBG: 49 minIOBPredBG: 49 minZTGuardBG: 4
+minUAMPredBG: 56
+avgPredBG: 52 COB: 0 / 0
+BG projected to remain above 101 for 75 minutes
+BG projected to remain above 70 for 105 minutes
+naive_eventualBG: -18 bgUndershoot: 88 zeroTempDuration: 105 zeroTempEffect: 51 carbsReq: 2
+---------- Reason --------------------------
+COB: 0, Dev: 79, BGI: -11, ISF: 32, CR: 2.0, Target: 101, minPredBG 49, minGuardBG 56, IOBpredBG 49, UAMpredBG 56; minGuardBG 56<70
+
+========== loop in row 15377 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:46:50.958Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 27 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 10.4 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 10.4 mg/dL per 5m; UAM Duration: 0.9 hours
+minPredBG: 32 minIOBPredBG: 39 minZTGuardBG: 5
+minUAMPredBG: 39
+avgPredBG: 32 COB: 0 / 0
+BG projected to remain above 101 for 65 minutes
+BG projected to remain above 70 for 90 minutes
+naive_eventualBG: -16 bgUndershoot: 86 zeroTempDuration: 90 zeroTempEffect: 43 carbsReq: 3
+---------- Reason --------------------------
+COB: 0, Dev: 62, BGI: -11, ISF: 32, CR: 2.0, Target: 101, minPredBG 32, minGuardBG 29, IOBpredBG 39, UAMpredBG 39; minGuardBG 29<70
+
+========== loop in row 15977 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:47:49.955Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 29 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 7.4 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 7.4 mg/dL per 5m; UAM Duration: 0.7 hours
+minPredBG: 13 minIOBPredBG: 39 minZTGuardBG: 6
+minUAMPredBG: 39
+avgPredBG: 13 COB: 0 / 0
+BG projected to remain above 101 for 60 minutes
+BG projected to remain above 70 for 75 minutes
+naive_eventualBG: -14 bgUndershoot: 84 zeroTempDuration: 75 zeroTempEffect: 36 carbsReq: 3
+---------- Reason --------------------------
+COB: 0, Dev: 45, BGI: -11, ISF: 32, CR: 2.0, Target: 101, minPredBG 13, minGuardBG 5, IOBpredBG 39, UAMpredBG 39; minGuardBG 5<70
+
+========== loop in row 16568 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:48:47.469Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 29 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 6.4 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 6.4 mg/dL per 5m; UAM Duration: 0.7 hours
+minPredBG: 11 minIOBPredBG: 39 minZTGuardBG: 9
+minUAMPredBG: 39
+avgPredBG: 11 COB: 0 / 0
+BG projected to remain above 101 for 55 minutes
+BG projected to remain above 70 for 75 minutes
+naive_eventualBG: -12 bgUndershoot: 82 zeroTempDuration: 75 zeroTempEffect: 36 carbsReq: 3
+---------- Reason --------------------------
+COB: 0, Dev: 39, BGI: -11, ISF: 32, CR: 2.0, Target: 101, minPredBG 11, minGuardBG 4, IOBpredBG 39, UAMpredBG 39; minGuardBG 4<70 119m left and 0.0 ~ req 0U/hr: no temp required
+
+========== loop in row 16779 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:49:49.520Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 28 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 6.5 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 6.5 mg/dL per 5m; UAM Duration: 0.8 hours
+minPredBG: 15 minIOBPredBG: 39 minZTGuardBG: 10
+minUAMPredBG: 39
+avgPredBG: 15 COB: 0 / 0
+BG projected to remain above 101 for 55 minutes
+BG projected to remain above 70 for 75 minutes
+naive_eventualBG: -10 bgUndershoot: 80 zeroTempDuration: 75 zeroTempEffect: 36 carbsReq: 3
+---------- Reason --------------------------
+COB: 0, Dev: 39, BGI: -11, ISF: 32, CR: 2.0, Target: 101, minPredBG 15, minGuardBG 11, IOBpredBG 39, UAMpredBG 39; minGuardBG 11<70 118m left and 0.0 ~ req 0U/hr: no temp required
+
+========== loop in row 16990 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:50:48.668Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 27 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 8.5 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 8.5 mg/dL per 5m; UAM Duration: 1.1 hours
+minPredBG: 34 minIOBPredBG: 39 minZTGuardBG: 12
+minUAMPredBG: 39
+avgPredBG: 34 COB: 0 / 0
+BG projected to remain above 101 for 60 minutes
+BG projected to remain above 70 for 85 minutes
+naive_eventualBG: -7 bgUndershoot: 77 zeroTempDuration: 85 zeroTempEffect: 41 carbsReq: 2
+---------- Reason --------------------------
+COB: 0, Dev: 51, BGI: -12, ISF: 32, CR: 2.0, Target: 101, minPredBG 34, minGuardBG 35, IOBpredBG 39, UAMpredBG 39; minGuardBG 35<70 117m left and 0.0 ~ req 0U/hr: no temp required
+
+========== loop in row 17190 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:51:49.444Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 26 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 10.5 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 10.5 mg/dL per 5m; UAM Duration: 1.3 hours
+minPredBG: 48 minIOBPredBG: 48 minZTGuardBG: 15
+minUAMPredBG: 66
+avgPredBG: 57 COB: 0 / 0
+BG projected to remain above 101 for 70 minutes
+BG projected to remain above 70 for 95 minutes
+naive_eventualBG: -3 bgUndershoot: 73 zeroTempDuration: 95 zeroTempEffect: 46 carbsReq: 2
+---------- Reason --------------------------
+COB: 0, Dev: 63, BGI: -12, ISF: 32, CR: 2.0, Target: 101, minPredBG 48, minGuardBG 66, IOBpredBG 48, UAMpredBG 66; minGuardBG 66<70 116m left and 0.0 ~ req 0U/hr: no temp required
+
+========== loop in row 17379 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:52:49.110Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 25 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 13.2 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 13.2 mg/dL per 5m; UAM Duration: 1.7 hours
+minPredBG: 70 minIOBPredBG: 68 minZTGuardBG: 20
+minUAMPredBG: 120
+avgPredBG: 94 COB: 0 / 0
+BG projected to remain above 101 for 85 minutes
+BG projected to remain above 70 for 145 minutes
+naive_eventualBG: 1 bgUndershoot: 69 zeroTempDuration: 145 zeroTempEffect: 70 carbsReq: 0
+---------- Reason --------------------------
+COB: 0, Dev: 79, BGI: -12, ISF: 32, CR: 2.0, Target: 101, minPredBG 70, minGuardBG 120, IOBpredBG 68, UAMpredBG 120; 120-70 in range: no temp required; setting current basal of 0.855 as temp. 
+
+========== loop in row 18031 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:53:44.959Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 24 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 14.3 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 14.3 mg/dL per 5m; UAM Duration: 2.2 hours
+minPredBG: 97 minIOBPredBG: 75 minZTGuardBG: 22
+minUAMPredBG: 172
+avgPredBG: 124 COB: 0 / 0
+BG projected to remain above 101 for 90 minutes
+naive_eventualBG: 3 bgUndershoot: 67 zeroTempDuration: 240 zeroTempEffect: 116 carbsReq: -3
+---------- Reason --------------------------
+COB: 0, Dev: 86, BGI: -12, ISF: 32, CR: 2.0, Target: 101, minPredBG 97, minGuardBG 172, IOBpredBG 75, UAMpredBG 172; 172-97 in range: no temp required; setting current basal of 0.855 as temp. 
+
+========== loop in row 18242 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:54:51.381Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 23 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 14.5 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 14.5 mg/dL per 5m; UAM Duration: 3 hours
+minPredBG: 113 minIOBPredBG: 79 minZTGuardBG: 24
+minUAMPredBG: 202
+avgPredBG: 166 COB: 0 / 0
+BG projected to remain above 101 for 95 minutes
+naive_eventualBG: 6 bgUndershoot: 64 zeroTempDuration: 240 zeroTempEffect: 116 carbsReq: -3
+---------- Reason --------------------------
+COB: 0, Dev: 87, BGI: -12, ISF: 32, CR: 2.0, Target: 101, minPredBG 113, minGuardBG 189, IOBpredBG 79, UAMpredBG 253; temp 0.00 < 1.59U/hr. 
+
+========== loop in row 18436 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:55:53.100Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 22 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 14.2 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 14.2 mg/dL per 5m; UAM Duration: 3 hours
+minPredBG: 113 minIOBPredBG: 81 minZTGuardBG: 26
+minUAMPredBG: 200
+avgPredBG: 166 COB: 0 / 0
+BG projected to remain above 101 for 95 minutes
+naive_eventualBG: 9 bgUndershoot: 61 zeroTempDuration: 240 zeroTempEffect: 116 carbsReq: -3
+---------- Reason --------------------------
+COB: 0, Dev: 86, BGI: -12, ISF: 32, CR: 2.0, Target: 101, minPredBG 113, minGuardBG 188, IOBpredBG 81, UAMpredBG 251; temp 0.00 < 1.59U/hr. 
+
+========== loop in row 18627 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:57:51.975Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 20 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 14.7 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 14.7 mg/dL per 5m; UAM Duration: 3 hours
+minPredBG: 122 minIOBPredBG: 92 minZTGuardBG: 34
+minUAMPredBG: 210
+avgPredBG: 180 COB: 0 / 0
+BG projected to remain above 101 for 110 minutes
+naive_eventualBG: 17 bgUndershoot: 53 zeroTempDuration: 240 zeroTempEffect: 116 carbsReq: -4
+---------- Reason --------------------------
+COB: 0, Dev: 88, BGI: -12, ISF: 32, CR: 2.0, Target: 101, minPredBG 122, minGuardBG 192, IOBpredBG 92, UAMpredBG 268; temp 0.00 < 2.15U/hr. 
+
+========== loop in row 19573 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:58:56.100Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.35 lastTempAge: 0 m tempModulus: 29 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 15.2 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 15.2 mg/dL per 5m; UAM Duration: 3 hours
+minPredBG: 116 minIOBPredBG: 77 minZTGuardBG: 21
+minUAMPredBG: 211
+avgPredBG: 168 COB: 0 / 0
+BG projected to remain above 101 for 100 minutes
+naive_eventualBG: 0 bgUndershoot: 70 zeroTempDuration: 240 zeroTempEffect: 116 carbsReq: -3
+---------- Reason --------------------------
+COB: 0, Dev: 91, BGI: -12, ISF: 32, CR: 2.0, Target: 101, minPredBG 116, minGuardBG 194, IOBpredBG 77, UAMpredBG 259; temp 0.35 < 1.79U/hr. 
+
+========== loop in row 20182 ========== of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+  created at= 2025-12-27T23:59:55.434Z
+---------- Script Debug --------------------
+Activity monitor disabled: tempTarget
+Sensitivity ratio set to 0.95 based on temp target of 101
+Adjusting basal from 0.9 to 0.855;
+ISF from 30.6 to 32.2
+CR: 2.0
+----------------------------------
+start AutoISF 3.1.0
+----------------------------------
+User setting iobTH=70% modulated to 66% or 8.64U
+due to profile %, exercise mode or similar
+Loop allows APS power level
+SMB disabled due to high temptarget of 101.0
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 29 m
+profile.sens: 30.6 sens: 32.2 CSF: 16.1
+Carb Impact: 16.7 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 16.7 mg/dL per 5m; UAM Duration: 3 hours
+minPredBG: 126 minIOBPredBG: 90 minZTGuardBG: 25
+minUAMPredBG: 228
+avgPredBG: 190 COB: 0 / 0
+BG projected to remain above 101 for 120 minutes
+naive_eventualBG: 4 bgUndershoot: 66 zeroTempDuration: 240 zeroTempEffect: 116 carbsReq: -3
+---------- Reason --------------------------
+COB: 0, Dev: 100, BGI: -12, ISF: 32, CR: 2.0, Target: 101, minPredBG 126, minGuardBG 198, IOBpredBG 90, UAMpredBG 290; temp 0.00 < 2.42U/hr. 

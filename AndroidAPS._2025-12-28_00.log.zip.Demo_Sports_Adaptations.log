@@ -1,0 +1,670 @@
+==================================================================
+Echo of software versions used
+------------------------------------------------------------------
+ emulator home directory       /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/
+ dated: 2026-01-04 12:00       module name: emulator_GUI.py
+ dated: 2026-03-10 22:20       module name: emulator_core.py
+ dated: 2026-01-05 10:50       module name: determine_basal.py
+------------------------------------------------------------------
+Echo of execution parameters used
+------------------------------------------------------------------
+Logfile(s) to scan    /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+Output options        All/-pred/-flowchart/LIST
+Decimal symbol        ,
+Start of time window  2000-01-01T00:00:00Z
+End of time window    2099-12-31T23:59:59Z
+==================================================================
+
+========== Echo of what-if definitions actioned for variant Demo_Sports_Adaptations
+========== created on Fri, 11 Dec 2026 14:32:27 +0100
+========== for loop events found in logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip
+
+loop execution in row=297 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:00:30.772Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=481 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:01:36.714Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=1489 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:02:33.354Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=1952 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:03:31.564Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=2275 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:04:32.180Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=2618 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:05:33.116Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=2825 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:06:30.938Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=3020 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:07:32.229Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=3207 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:08:32.277Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=3392 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:09:33.042Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=3592 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:10:32.764Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=4224 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:11:32.800Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=4413 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:12:32.956Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=4608 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:13:36.265Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=4792 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:14:34.780Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=5014 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:15:35.944Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=5199 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:16:35.364Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=5386 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:17:35.039Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=5573 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:18:36.379Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=5760 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:19:35.943Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=5956 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:20:35.393Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=6140 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:21:38.175Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=6328 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:22:39.064Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=6516 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:23:42.666Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=6712 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:24:37.519Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=6909 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:25:39.853Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=7933 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:26:43.579Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=8601 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:27:48.250Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=8902 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:28:45.925Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=9578 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:29:47.265Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=10331 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:30:43.965Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=10893 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:31:44.486Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=11483 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:32:42.488Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=11687 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:33:44.810Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=11903 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:34:44.186Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=12109 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:35:44.180Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=12288 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:36:44.653Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=12474 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:37:44.575Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=12655 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:38:45.624Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=12838 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:39:44.605Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=13026 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:40:46.454Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=13204 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:41:47.144Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=13398 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:42:46.858Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=14252 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:43:51.441Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=14866 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:44:49.883Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=15105 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:45:52.173Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=15377 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:46:50.958Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=15977 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:47:49.955Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=16568 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:48:47.469Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=16779 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:49:49.520Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=16990 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:50:48.668Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=17190 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:51:49.444Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=17379 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:52:49.110Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=18031 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:53:44.959Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=18242 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:54:51.381Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=18436 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:55:53.100Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=18627 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:57:51.975Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=19573 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:58:56.100Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+
+loop execution in row=20182 of logfile /home/dries/Visual_studio_projects/APS-what-if-debian-working-backup/software/aapsLogs/AndroidAPS._2025-12-28_00.log.zip at= 2025-12-27T23:59:55.434Z
+edited old value of True in profile with enable_autoISF=False
+edited old value of 0.6 in profile with smb_delivery_ratio=0.5
+not actioned: [], [], []
+edited old value of 81.0 in profile with min_bg=101
+edited old value of 99.0 in profile with max_bg=101
+#rofile is an unrecognised array/json/keyword not actioned: [#rofile], [target_bg], [int((profile['min_bg'] + profile['max_bg'])/2]
+appended new entry to profile with tempTargetset=True
+edited old value of False in profile with temptargetSet=True
+edited old value of True in profile with allowSMB_with_high_temptarget=False
+END

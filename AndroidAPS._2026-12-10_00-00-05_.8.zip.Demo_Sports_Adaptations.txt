@@ -1,0 +1,203 @@
+AAPS scan from Demo_Sports_Adaptations for SMB comparison created on Fri, 11 Dec 2026 17:50:48 +0100
+FILE=/home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip
+
+========== loop in row 927 ========== of logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip
+  created at= 2026-12-10T03:26:55.147Z
+---------- Script Debug --------------------
+Sensitivity ratio set to 0.98 based on temp target of 101
+Adjusting basal from 0.95 to 0.931;
+ISF from 27.0 to 27.6
+CR: 3.3
+----------------------------------
+start AutoISF (older version)
+----------------------------------
+User setting iobTH=100% disables iobTH method
+SMB disabled (!microBolusAllowed)
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 0 m
+profile.sens: 27 sens: 27.6 CSF: 8.36
+Carb Impact: 0.6 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 0.6 mg/dL per 5m; UAM Duration: 0.4 hours
+minPredBG: 98 minIOBPredBG: 99 minZTGuardBG: 96
+minUAMPredBG: 97
+avgPredBG: 98 COB: 0.0 / 0.0
+BG projected to remain above 101 for 0 minutes
+BG projected to remain above 70 for 240 minutes
+naive_eventualBG: 96 bgUndershoot: -26 zeroTempDuration: 240 zeroTempEffect: 105 carbsReq: -16
+---------- Reason --------------------------
+COB: 0.0, Dev: 4, BGI: 0, ISF: 28, CR: 3.3, Target: 101, minPredBG 98, minGuardBG 97, IOBpredBG 99, UAMpredBG 97; Eventual BG 100 < 101, setting 0.791U/hr. 
+
+========== loop in row 5070 ========== of logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip
+  created at= 2026-12-10T03:31:57.496Z
+---------- Script Debug --------------------
+Sensitivity ratio set to 0.98 based on temp target of 101
+Adjusting basal from 0.95 to 0.931;
+ISF from 27.0 to 27.6
+CR: 3.3
+----------------------------------
+start AutoISF (older version)
+----------------------------------
+User setting iobTH=100% disables iobTH method
+SMB disabled (!microBolusAllowed)
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 0 m
+profile.sens: 27 sens: 27.6 CSF: 8.36
+Carb Impact: 4.1 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 4.1 mg/dL per 5m; UAM Duration: 3 hours
+minPredBG: 145 minIOBPredBG: 127 minZTGuardBG: 105
+minUAMPredBG: 145
+avgPredBG: 152 COB: 0.0 / 0.0
+BG projected to remain above 101 for 240 minutes
+naive_eventualBG: 105 bgUndershoot: -35 zeroTempDuration: 240 zeroTempEffect: 105 carbsReq: -17
+---------- Reason --------------------------
+COB: 0.0, Dev: 25, BGI: 0, ISF: 28, CR: 3.3, Target: 101, minPredBG 145, minGuardBG 109, IOBpredBG 127, UAMpredBG 176; adj. req. rate: 4.11 to maxSafeBasal: 3.3, no temp, setting 3.3U/hr. 
+
+========== loop in row 9458 ========== of logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip
+  created at= 2026-12-10T03:37:01.844Z
+---------- Script Debug --------------------
+Sensitivity ratio set to 0.98 based on temp target of 101
+Adjusting basal from 0.95 to 0.931;
+ISF from 27.0 to 27.6
+CR: 3.3
+----------------------------------
+start AutoISF (older version)
+----------------------------------
+User setting iobTH=100% disables iobTH method
+SMB disabled (!microBolusAllowed)
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 3.3 lastTempAge: 0 m tempModulus: 25 m
+profile.sens: 27 sens: 27.6 CSF: 8.36
+Carb Impact: 1 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: 1 mg/dL per 5m; UAM Duration: 0.5 hours
+minPredBG: 103 minIOBPredBG: 104 minZTGuardBG: 103
+minUAMPredBG: 101
+avgPredBG: 103 COB: 0.0 / 0.0
+BG projected to remain above 101 for 240 minutes
+naive_eventualBG: 98 bgUndershoot: -28 zeroTempDuration: 240 zeroTempEffect: 105 carbsReq: -16
+---------- Reason --------------------------
+COB: 0.0, Dev: 6, BGI: 0, ISF: 28, CR: 3.3, Target: 101, minPredBG 103, minGuardBG 101, IOBpredBG 104, UAMpredBG 101; 25m@3.3 > 2 * insulinReq. Setting temp basal of 1.07U/hr. 
+
+========== loop in row 13647 ========== of logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip
+  created at= 2026-12-10T03:42:04.024Z
+---------- Script Debug --------------------
+Sensitivity ratio set to 0.98 based on temp target of 101
+Adjusting basal from 0.95 to 0.931;
+ISF from 27.0 to 27.6
+CR: 3.3
+----------------------------------
+start AutoISF (older version)
+----------------------------------
+User setting iobTH=100% disables iobTH method
+SMB disabled (!microBolusAllowed)
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 3.3 lastTempAge: 0 m tempModulus: 20 m
+profile.sens: 27 sens: 27.6 CSF: 8.36
+Carb Impact: -4 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: -4 mg/dL per 5m; UAM Duration: 0 hours
+minPredBG: 67 minIOBPredBG: 64 minZTGuardBG: 94
+minUAMPredBG: 64
+avgPredBG: 94 COB: 0.0 / 0.0
+BG projected to remain above 101 for 0 minutes
+BG projected to remain above 70 for 75 minutes
+naive_eventualBG: 85 bgUndershoot: -15 zeroTempDuration: 75 zeroTempEffect: 33 carbsReq: -6
+---------- Reason --------------------------
+COB: 0.0, Dev: 0, BGI: 0, ISF: 28, CR: 3.3, Target: 101, minPredBG 67, minGuardBG 64, IOBpredBG 64; minGuardBG 64<70
+
+========== loop in row 18065 ========== of logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip
+  created at= 2026-12-10T03:47:06.589Z
+---------- Script Debug --------------------
+Sensitivity ratio set to 0.98 based on temp target of 101
+Adjusting basal from 0.95 to 0.931;
+ISF from 27.0 to 27.6
+CR: 3.3
+----------------------------------
+start AutoISF (older version)
+----------------------------------
+User setting iobTH=100% disables iobTH method
+SMB disabled (!microBolusAllowed)
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 25 m
+profile.sens: 27 sens: 27.6 CSF: 8.36
+Carb Impact: -5 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: -5 mg/dL per 5m; UAM Duration: 0 hours
+minPredBG: 61 minIOBPredBG: 53 minZTGuardBG: 87
+minUAMPredBG: 53
+avgPredBG: 87 COB: 0.0 / 0.0
+BG projected to remain above 101 for 0 minutes
+BG projected to remain above 70 for 25 minutes
+naive_eventualBG: 80 bgUndershoot: -10 zeroTempDuration: 25 zeroTempEffect: 11 carbsReq: -3
+---------- Reason --------------------------
+COB: 0.0, Dev: -8, BGI: 0, ISF: 28, CR: 3.3, Target: 101, minPredBG 61, minGuardBG 53, IOBpredBG 53; minGuardBG 53<70
+
+========== loop in row 21806 ========== of logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip
+  created at= 2026-12-10T03:51:09.888Z
+---------- Script Debug --------------------
+Sensitivity ratio set to 0.98 based on temp target of 101
+Adjusting basal from 0.95 to 0.931;
+ISF from 27.0 to 27.6
+CR: 3.3
+----------------------------------
+start AutoISF (older version)
+----------------------------------
+User setting iobTH=100% disables iobTH method
+SMB disabled (!microBolusAllowed)
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 26 m
+profile.sens: 27 sens: 27.6 CSF: 8.36
+Carb Impact: -3.3 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: -3.3 mg/dL per 5m; UAM Duration: 0 hours
+minPredBG: 69 minIOBPredBG: 63 minZTGuardBG: 86
+minUAMPredBG: 63
+avgPredBG: 86 COB: 0.0 / 0.0
+BG projected to remain above 101 for 0 minutes
+BG projected to remain above 70 for 40 minutes
+naive_eventualBG: 80 bgUndershoot: -10 zeroTempDuration: 40 zeroTempEffect: 17 carbsReq: -3
+---------- Reason --------------------------
+COB: 0.0, Dev: -12, BGI: 0, ISF: 28, CR: 3.3, Target: 101, minPredBG 69, minGuardBG 63, IOBpredBG 63; minGuardBG 63<70 86m left and 0.0 ~ req 0U/hr: no temp required
+
+========== loop in row 25936 ========== of logfile /home/dries/Visual_studio_projects/APS_what_if_version_4_0_0_ai_3_2_0/APS-what-if/software/aapsLogs/AndroidAPS._2026-12-10_00-00-05_.8.zip
+  created at= 2026-12-10T03:56:12.747Z
+---------- Script Debug --------------------
+Sensitivity ratio set to 0.98 based on temp target of 101
+Adjusting basal from 0.95 to 0.931;
+ISF from 27.0 to 27.6
+CR: 3.3
+----------------------------------
+start AutoISF (older version)
+----------------------------------
+User setting iobTH=100% disables iobTH method
+SMB disabled (!microBolusAllowed)
+autoISF disabled in Preferences
+----------------------------------
+end autoISF
+----------------------------------
+currenttemp: 0.0 lastTempAge: 0 m tempModulus: 21 m
+profile.sens: 27 sens: 27.6 CSF: 8.36
+Carb Impact: -1.2 mg/dL per 5m; CI Duration: 0 hours; remaining CI (~2h peak): 0 mg/dL per 5m
+UAM Impact: -1.2 mg/dL per 5m; UAM Duration: 0 hours
+minPredBG: 79 minIOBPredBG: 77 minZTGuardBG: 87
+minUAMPredBG: 77
+avgPredBG: 87 COB: 0.0 / 0.0
+BG projected to remain above 101 for 0 minutes
+BG projected to remain above 70 for 240 minutes
+naive_eventualBG: 83 bgUndershoot: -13 zeroTempDuration: 240 zeroTempEffect: 105 carbsReq: -14
+---------- Reason --------------------------
+COB: 0.0, Dev: -11, BGI: 0, ISF: 28, CR: 3.3, Target: 101, minPredBG 79, minGuardBG 77, IOBpredBG 77; Eventual BG 72 < 101, setting 30m zero temp.  81m left and 0.0 ~ req 0U/hr: no temp required
