@@ -2217,10 +2217,29 @@ def getBgTimeIndex(iFrame):
     #print(' bgIndex is: '+str(bgIndex), ' bgTime is: '+str(bgTime[bgIndex]), str(ele))
     return bgIndex
 
+def _plot_frames_wanted():
+    # number of horizontal strips needed for the active plot options
+    frameIns  = featured('insReq') or featured('maxBolus') or featured('SMB') or featured('basal')
+    frameBG   = featured('bg') or featured('target') or featured('pred') or featured('as ratio') or featured('autoISF') or featured('ISF') or featured('cob') or featured('iob') or featured('activity')
+    frameFlow = featured('flowchart')
+    return (1 if frameIns else 0) + (2 if frameBG else 0) + (6 if frameFlow else 0)
+
+def _skip_plots_no_matplotlib(head1, head2, entries):
+    # Graceful degradation: plotting is optional, the emulation results are not.
+    sub_issue('Python package "matplotlib" is not installed: PDF graphics are skipped.')
+    sub_issue('Emulation results (.csv, .log, .delta) were written normally.')
+    sub_issue('Enable graphics with:  python3 -m pip install -r requirements.txt')
+    if _plot_frames_wanted() == 0:
+        log_msg('\nno plot options active')
+        return
+    if featured('LIST'):                                                    # keep the tabular output in the message window
+        log_msg(head1)
+        log_msg(head2)
+        for millis in loop_mills:
+            if millis in entries:
+                log_msg(entries[millis].replace('.', my_decimal))
+
 def XYplots(loopCount, head1, head2, entries) :
-    import matplotlib.pyplot as plt
-    from matplotlib.animation import FFMpegWriter
-    from matplotlib.backends.backend_pdf import PdfPages
     global yStep, yRange, thickness
     # ---   ensure that last loop was finished  -------------
     #f len(loop_mills) < len(bg)            :   bg.pop()            # bg  has its own vectors
@@ -2250,6 +2269,14 @@ def XYplots(loopCount, head1, head2, entries) :
     if len(loop_mills) < len(origAI_ratio)  :   origAI_ratio.pop()
     if len(loop_mills) < len(emulAI_ratio)  :   emulAI_ratio.pop()
     if len(loop_mills) < len(activity)      :   activity.pop()
+
+    # ---   plotting needs matplotlib; without it the text results remain valid
+    try:
+        import matplotlib.pyplot as plt
+        from matplotlib.backends.backend_pdf import PdfPages
+    except ImportError:
+        _skip_plots_no_matplotlib(head1, head2, entries)
+        return
 
     # ---   complete the curves to close the polygon for area fill
     cob_area = []
